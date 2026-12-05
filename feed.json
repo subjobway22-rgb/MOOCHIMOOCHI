@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-05T07:40:50.674Z",
+ "updated": "2026-12-05T20:27:33.070Z",
  "items": [
+  {
+   "id": "nw-FKeVVYVjJWRTF1TWc_b2M9NQ",
+   "type": "news",
+   "mood": "laugh",
+   "animal": true,
+   "title": "‘반반 얼굴’ 고양이가 새끼를 낳으면?…SNS 스타 고양이 화제",
+   "source": "JTBC",
+   "time": "2026-12-05T19:06:18.000Z",
+   "link": "https://news.jtbc.co.kr/article/NB11955711"
+  },
+  {
+   "id": "nw-NnNVRXRjNSSGRPZHc_b2M9NQ",
+   "type": "news",
+   "mood": "hope",
+   "animal": false,
+   "title": "흰발농게 99% 탐지 시간 보령 5분·신도 9분 추정",
+   "source": "비건뉴스",
+   "time": "2026-12-05T09:31:37.000Z",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=416941",
+   "image": "https://www.vegannews.co.kr/data/photos/20261249/art_17964630978504.jpg"
+  },
+  {
+   "id": "nw-s5d1pGbENjM0YwVkE_b2M9NQ",
+   "type": "news",
+   "mood": "hope",
+   "animal": false,
+   "title": "[D:이슈] 300여년 전 멸종한 ‘도도새’, 유전자 기술로 복원한다",
+   "source": "JTBC",
+   "time": "2026-12-05T00:21:19.000Z",
+   "link": "https://news.jtbc.co.kr/article/NB12113277",
+   "image": "https://thumb.jtbc.co.kr/photo/r600x0/news/2023/02/02/202302021551321799_LC.jpg"
+  },
+  {
+   "id": "yt-MI4oOclvH_o",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "하악질을 모르는 아기 고양이의 분노",
+   "source": "유튜브 · 댕냥맛집",
+   "time": "2026-12-04T22:00:30.000Z",
+   "link": "https://www.youtube.com/watch?v=MI4oOclvH_o",
+   "videoId": "MI4oOclvH_o",
+   "cute": 0.58,
+   "species": null
+  },
   {
    "id": "nw-0VkRsdGJWWTNXa0ozP29jPTU",
    "type": "news",
@@ -12,15 +57,15 @@
    "link": "https://weverse.io/hearts2hearts/fanpost/4-235027340?hl=zh-cn"
   },
   {
-   "id": "nw-x4U1ROUk5uSm1Va0U_b2M9NQ",
+   "id": "nw-SVdHRlhXbEYxV25rND9vYz01",
    "type": "news",
    "mood": "heal",
    "animal": true,
-   "title": "\"혹시\" 택배 반품 뒤 받은 전화...'966㎞' 여정 떠난 고양이, 무슨 일?",
-   "source": "머니투데이",
-   "time": "2026-12-04T12:57:38.000Z",
-   "link": "https://www.mt.co.kr/world/2026/12/04/2026120420531698051",
-   "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1606,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026120420531698051_1.jpg"
+   "title": "미유펫 인천점, 12월 강아지·고양이 선착순 분양 이벤트 실시",
+   "source": "뉴스로드",
+   "time": "2026-12-04T09:14:32.000Z",
+   "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68962",
+   "image": "https://cdn.newsroad.co.kr/news/thumbnail/202612/68962_93692_1318_v150.jpg"
   },
   {
    "id": "nw-1VMFQxSllUVnBSVFE_b2M9NQ",
@@ -58,19 +103,6 @@
    "image": "https://www.techm.kr/news/thumbnail/202612/158091_227259_3139_v150.jpg"
   },
   {
-   "id": "yt-U_v2SqZokns",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "Baby Elephants Are Too Naughty 😂🐘 (Part 4)",
-   "source": "유튜브 · Abhishek Decoded",
-   "time": "2026-12-04T07:08:11.000Z",
-   "link": "https://www.youtube.com/watch?v=U_v2SqZokns",
-   "videoId": "U_v2SqZokns",
-   "cute": 0.46,
-   "species": "elephant"
-  },
-  {
    "id": "nw-aVZtcHdOVTlPTm1jNT9vYz01",
    "type": "news",
    "mood": "touch",
@@ -90,17 +122,6 @@
    "time": "2026-12-04T06:30:17.000Z",
    "link": "https://www.munwhamagazine.co.kr/news/articleView.html?idxno=6497",
    "image": "https://cdn.munwhamagazine.co.kr/news/thumbnail/202612/6497_12215_2913_v150.jpg"
-  },
-  {
-   "id": "nw-NNWGN3VmtWQmVDMTM_b2M9NQ",
-   "type": "news",
-   "mood": "heal",
-   "animal": true,
-   "title": "강아지 50불·고양이 20불에 입양하세요…10일까지 LA 등 3곳서 진행",
-   "source": "미주중앙일보",
-   "time": "2026-12-04T04:56:00.000Z",
-   "link": "https://www.koreadaily.com/article/20261203215610511",
-   "image": "https://www.koreadaily.com/resources/usa/thumbnail_image/2026/12/05/6ba3b46d-8b34-434f-be02-0b1c4991d0d5.jpg"
   },
   {
    "id": "nw-KWVNqbGZWMHc0YlUwP29jPTU",
@@ -180,17 +201,6 @@
    "image": "https://cdn.coenworks.com/Files/30/News/202612/7122_20261203172546041.jpg"
   },
   {
-   "id": "nw-SkdXWGx2WVZaT2NFTT9vYz01",
-   "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "[체험기] 크래프톤 ‘왈츠앤잼’, 귀여운 강아지와 떠난 사후 세계…생각보다 험난한 모험",
-   "source": "디지틀조선TV",
-   "time": "2026-12-03T08:01:14.000Z",
-   "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/02/2026120280130.html",
-   "image": "https://www.dizzotv.com/site/data/img_dir/2026/12/02/2026120280129_0.png"
-  },
-  {
    "id": "nw-xR2JWSjRNM2xpTUdNP29jPTU",
    "type": "news",
    "mood": "heal",
@@ -234,6 +244,19 @@
    "link": "http://www.muannews.com/news/articleViewAmp.html?idxno=510050"
   },
   {
+   "id": "yt-_iVATa7gouI",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "바나나 격파한 아기 리트리버, 다음 상대는 아보카도 ㅋㅋㅋ #강아지 #리트리버",
+   "source": "유튜브 · 별걸다순위",
+   "time": "2026-12-03T02:50:12.000Z",
+   "link": "https://www.youtube.com/watch?v=_iVATa7gouI",
+   "videoId": "_iVATa7gouI",
+   "cute": 0.33,
+   "species": null
+  },
+  {
    "id": "nw-RVIwWjFSNGVEZzBXZz9vYz01",
    "type": "news",
    "mood": "touch",
@@ -244,17 +267,6 @@
    "link": "https://www.incheonin.com/news/articleView.html?idxno=122771"
   },
   {
-   "id": "nw-VGMyTnFiWGs1VkZvMD9vYz01",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "수원시 팔달구 화서2동에 매년 전해지는 따뜻한 이웃사랑",
-   "source": "누리일보",
-   "time": "2026-12-03T02:10:20.000Z",
-   "link": "https://nuriilbo.com/mobile/article.html?no=954657",
-   "image": "https://www.nuriilbo.com/data/photos/portnews/202612/20261203104615-53576.jpg"
-  },
-  {
    "id": "nw-OXlkblF5UjIwellrRT9vYz01",
    "type": "news",
    "mood": "touch",
@@ -263,6 +275,17 @@
    "source": "마을신문 금천in",
    "time": "2026-12-03T02:09:42.000Z",
    "link": "https://www.gcinnews.com/news/articleView.html?idxno=15336"
+  },
+  {
+   "id": "nw-HYlVNNExVcE9Sa3huP29jPTU",
+   "type": "news",
+   "mood": "heal",
+   "animal": true,
+   "title": "‘강아지를 사랑해서, 그냥 두고 볼 수 없었어요!’ 동광초 12살 구조대",
+   "source": "보은사람들",
+   "time": "2026-12-03T00:47:48.000Z",
+   "link": "https://www.boeunpeople.com/news/articleView.html?idxno=82645",
+   "image": "https://cdn.boeunpeople.com/news/photo/202612/82645_97116_3923.jpg"
   },
   {
    "id": "nw-BWek1HbFdSSE56WXc_b2M9NQ",
@@ -285,7 +308,7 @@
    "time": "2026-12-02T21:45:06.000Z",
    "link": "https://www.youtube.com/watch?v=lzL6xQGFzH8",
    "videoId": "lzL6xQGFzH8",
-   "cute": 0.32,
+   "cute": 0.36,
    "species": "rabbit"
   },
   {
@@ -309,7 +332,7 @@
    "time": "2026-12-02T09:30:16.000Z",
    "link": "https://www.youtube.com/watch?v=SOnPfpFgQug",
    "videoId": "SOnPfpFgQug",
-   "cute": 0.38,
+   "cute": 0.39,
    "species": null
   },
   {
@@ -324,15 +347,26 @@
    "image": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/02/2026120216445703251_m.jpg"
   },
   {
-   "id": "nw-wUVUwZEJYMnRSVGpVP29jPTU",
+   "id": "nw-VnlTM2swVXpOME1GRT9vYz01",
    "type": "news",
    "mood": "heal",
    "animal": true,
-   "title": "한 집에 개·고양이 152마리···대구 북구·동물보호단체 구조",
-   "source": "대구MBC",
-   "time": "2026-12-02T06:19:06.000Z",
-   "link": "https://dgmbc.com/NewsArticle/876603",
-   "image": "https://dgmbc.com/main/images/news/dg1.jpg"
+   "title": "악취-곰팡이 가득 16평 집에 개-고양이 152마리가…",
+   "source": "동아일보",
+   "time": "2026-12-02T07:31:00.000Z",
+   "link": "https://www.donga.com/news/Society/article/all/20261202/135131427/2",
+   "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/02/135131428.2.jpg"
+  },
+  {
+   "id": "nw-1UlNuVldaREZLZDJnP29jPTU",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "연동지역사회보장협의체, 제철김치로 전하는 따뜻한 이웃사랑",
+   "source": "제주사회복지신문",
+   "time": "2026-12-02T05:21:24.000Z",
+   "link": "https://www.jejubokjinews.com/news/articleView.html?idxno=22934",
+   "image": "https://cdn.jejubokjinews.com/news/thumbnail/202612/22934_22032_2111_v150.jpg"
   },
   {
    "id": "nw-eGMwbHpaVnBKYzFCWj9vYz01",
@@ -344,16 +378,6 @@
    "time": "2026-12-02T05:20:26.000Z",
    "link": "https://www.yjinews.com/news/articleView.html?idxno=93590",
    "image": "https://cdn.yjinews.com/news/thumbnail/202612/93590_117674_2015_v150.jpg"
-  },
-  {
-   "id": "nw-NE1qTllSbE5IWTBOMz9vYz01",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "[광교1동] 지역사회보장협의체, 반찬·과일 나눔으로 따뜻한 이웃사랑 실천",
-   "source": "수원시 인터넷신문",
-   "time": "2026-12-02T04:26:30.000Z",
-   "link": "https://news.suwon.go.kr/?p=32&viewMode=view&reqIdx=202612020701238789"
   },
   {
    "id": "nw-twelNITTBjbFJzY2c_b2M9NQ",
@@ -378,17 +402,6 @@
    "image": "https://edata.ekn.kr/data/ekn/image/2026/12/02/ekn20261202000012.jpg"
   },
   {
-   "id": "nw-tKYVdrMHRVak5NUWc_b2M9NQ",
-   "type": "news",
-   "mood": "heal",
-   "animal": true,
-   "title": "곰팡이·악취 가득한 16평 집에서…개·고양이 152마리 구조",
-   "source": "이투데이",
-   "time": "2026-12-01T22:36:00.000Z",
-   "link": "https://www.etoday.co.kr/news/view/2655539",
-   "image": "https://img.etoday.co.kr/pto_db/2026/12/20261202073337_2426914_1000_750.jpg"
-  },
-  {
    "id": "nw-ZOV2xaY2xjNWJIaEI_b2M9NQ",
    "type": "news",
    "mood": "heal",
@@ -398,17 +411,6 @@
    "time": "2026-12-01T14:20:00.000Z",
    "link": "https://weekly.chosun.com/news/articleView.html?idxno=60312",
    "image": "https://cdn.weekly.chosun.com/news/photo/202612/60312_90310_5939.jpg"
-  },
-  {
-   "id": "nw-rSnphRFU1YmtVNVlnP29jPTU",
-   "type": "news",
-   "mood": "heal",
-   "animal": true,
-   "title": "\"16평 집에서 무슨 일이 있었길래\"…개·고양이 152마리 구조된 사연",
-   "source": "아시아경제",
-   "time": "2026-12-01T12:52:47.000Z",
-   "link": "https://www.asiae.co.kr/article/2026120121400707323",
-   "image": "https://cphoto.asiae.co.kr/listimglink/1/2026120121382030773_1796128700.jpg"
   },
   {
    "id": "nw-qQmFWbU5LV1ZjMFpRP29jPTU",
@@ -442,6 +444,28 @@
    "link": "https://www.kukinews.com/article/view/kuk202611300016"
   },
   {
+   "id": "nw-WVTRVRTFVTFZZM053P29jPTU",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "[포토] 구리시 가족봉사단, 연탄 한 장에 담은 따뜻한 이웃사랑",
+   "source": "유교신문",
+   "time": "2026-12-01T03:24:59.000Z",
+   "link": "https://www.cfnews.kr/mobile/article.html?no=113865",
+   "image": "https://www.cfnews.kr/data/photos/20261249/art_17960954401863_b0db21.jpg"
+  },
+  {
+   "id": "nw-TU204eVYyOXlUR0ZmP29jPTU",
+   "type": "news",
+   "mood": "heal",
+   "animal": true,
+   "title": "크래용·돌고도네이션, 유기견 보호 봉사활동 진행",
+   "source": "뉴스핌",
+   "time": "2026-12-01T01:40:00.000Z",
+   "link": "https://www.newspim.com/news/view/20261201000468",
+   "image": "https://img.newspim.com/news/2026/12/01/2612011033483490_t1.jpg"
+  },
+  {
    "id": "nw-VWXRURWR6U1ZGR1dRP29jPTU",
    "type": "news",
    "mood": "hope",
@@ -451,6 +475,17 @@
    "time": "2026-12-01T01:05:50.000Z",
    "link": "https://go.seoul.co.kr/news/prnewsView.php?id=439809&section=b_sec_1&page=335",
    "image": "https://imggo.seoul.co.kr/img/go_share.png"
+  },
+  {
+   "id": "nw-EyYldwM1RUSTBTblU_b2M9NQ",
+   "type": "news",
+   "mood": "heal",
+   "animal": true,
+   "title": "안다즈 서울 강남·파크 하얏트 서울, 유기견 보호소 봉사활동 진행",
+   "source": "매일일보",
+   "time": "2026-11-30T23:55:09.000Z",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2025383",
+   "image": "https://cdn.m-i.kr/news/photo/202612/2025383_2026313_4845.jpg"
   },
   {
    "id": "yt-H32eN_7k1BY",
@@ -475,7 +510,7 @@
    "time": "2026-11-30T23:22:24.000Z",
    "link": "https://www.youtube.com/watch?v=N84MCT3LykI",
    "videoId": "N84MCT3LykI",
-   "cute": 0.66,
+   "cute": 0.62,
    "species": "elephant"
   },
   {
@@ -487,17 +522,6 @@
    "source": "코리아투데이뉴스",
    "time": "2026-11-30T19:50:00.000Z",
    "link": "https://www.ktnnews.co.kr/133476"
-  },
-  {
-   "id": "nw-NlltbHZRMWx4YlV3NT9vYz01",
-   "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "[일사일언] 냥이가 무슨 죄냥",
-   "source": "조선일보",
-   "time": "2026-11-30T15:39:00.000Z",
-   "link": "https://www.chosun.com/culture-life/culture_general/2026/12/01/IKZPLRBVC5FYLMIQT42KSBBCY4/",
-   "image": "https://www.chosun.com/resizer/v2/VRRPKZSTNBBUFAVD2MQOKLWWGI.jpg?auth=e4df5c9f48236660b53931f67a66650b2c5ad8395fb621d17778de4d3351cb56&width=1200&height=630&smart=true"
   },
   {
    "id": "yt-T8d7y4gY2YE",
@@ -546,16 +570,26 @@
    "image": "https://cdn.news2day.co.kr/data2/content/image/2026/11/30/.cache/512/20261130500193.jpg"
   },
   {
-   "id": "yt-VnhkrV4RcCY",
-   "type": "video",
-   "mood": "heal",
+   "id": "nw-TlZsYzJkRlpoVW01Zj9vYz01",
+   "type": "news",
+   "mood": "laugh",
    "animal": true,
-   "title": "awwwwwwwh so cute 🥰🥰 #puppy #dogvideos #dogvideos",
-   "source": "유튜브 · Dogosolo worldz",
-   "time": "2026-11-29T12:10:09.000Z",
-   "link": "https://www.youtube.com/watch?v=VnhkrV4RcCY",
-   "videoId": "VnhkrV4RcCY",
-   "cute": 0.18,
+   "title": "“우리 강아지 대두 아닌데ㅠㅠ...” 다이소표 강아지 모자, 안맞아도 인기 만점",
+   "source": "녹색경제신문",
+   "time": "2026-11-30T05:52:17.000Z",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=355915"
+  },
+  {
+   "id": "yt-CnWHxO_9llE",
+   "type": "video",
+   "mood": "laugh",
+   "animal": true,
+   "title": "“Too Many Rules!” Baby Sam Is Moving to Grandma’s 😂🐰",
+   "source": "유튜브 · Sam Family",
+   "time": "2026-11-29T15:00:16.000Z",
+   "link": "https://www.youtube.com/watch?v=CnWHxO_9llE",
+   "videoId": "CnWHxO_9llE",
+   "cute": 0.64,
    "species": null
   },
   {
@@ -568,7 +602,7 @@
    "time": "2026-11-29T08:30:19.000Z",
    "link": "https://www.youtube.com/watch?v=eqO9xrpSADk",
    "videoId": "eqO9xrpSADk",
-   "cute": 0.58,
+   "cute": 0.54,
    "species": null
   },
   {
@@ -594,7 +628,7 @@
    "time": "2026-11-29T00:27:53.000Z",
    "link": "https://www.youtube.com/watch?v=VsOkhNeEzB0",
    "videoId": "VsOkhNeEzB0",
-   "cute": 0.33,
+   "cute": 0.29,
    "species": null
   },
   {
@@ -607,7 +641,7 @@
    "time": "2026-11-28T15:46:02.000Z",
    "link": "https://www.youtube.com/watch?v=cxbIBFg_KcY",
    "videoId": "cxbIBFg_KcY",
-   "cute": 0.59,
+   "cute": 0.6,
    "species": "elephant"
   },
   {
@@ -646,7 +680,20 @@
    "time": "2026-11-28T05:00:12.000Z",
    "link": "https://www.youtube.com/watch?v=5wAYcTkMEkI",
    "videoId": "5wAYcTkMEkI",
-   "cute": 0.86,
+   "cute": 0.84,
+   "species": "panda"
+  },
+  {
+   "id": "yt-4_uPYfni_HY",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "곰인형 치우라며 팔에 찰싹 붙은 질투쟁이 아기 판다ㅋㅋ",
+   "source": "유튜브 · 뽀짝시그널",
+   "time": "2026-11-27T23:40:10.000Z",
+   "link": "https://www.youtube.com/watch?v=4_uPYfni_HY",
+   "videoId": "4_uPYfni_HY",
+   "cute": 0.78,
    "species": "panda"
   },
   {
@@ -659,7 +706,7 @@
    "time": "2026-11-27T21:00:11.000Z",
    "link": "https://www.youtube.com/watch?v=ktOLU-rPMj8",
    "videoId": "ktOLU-rPMj8",
-   "cute": 0.3,
+   "cute": 0.46,
    "species": "rabbit"
   },
   {
@@ -672,7 +719,7 @@
    "time": "2026-11-27T12:40:26.000Z",
    "link": "https://www.youtube.com/watch?v=b1cZuPgBcQM",
    "videoId": "b1cZuPgBcQM",
-   "cute": 0.4,
+   "cute": 0.33,
    "species": null
   },
   {
@@ -702,32 +749,6 @@
    "species": null
   },
   {
-   "id": "yt-Zlf8pnJOJxQ",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "뽀뽀하려다 발라당 넘어지고 신나게 뛰어다니는 아기 댕댕이",
-   "source": "유튜브 · 뽀짝시그널",
-   "time": "2026-11-26T07:20:03.000Z",
-   "link": "https://www.youtube.com/watch?v=Zlf8pnJOJxQ",
-   "videoId": "Zlf8pnJOJxQ",
-   "cute": 0.67,
-   "species": null
-  },
-  {
-   "id": "yt-ok--Kz7P604",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "Gungun Stretches… Then Tips Over #panda #desiighnerpanda #funny #babypanda #cute#pingping#fushuang",
-   "source": "유튜브 · gungunthepanda",
-   "time": "2026-11-25T00:00:01.000Z",
-   "link": "https://www.youtube.com/watch?v=ok--Kz7P604",
-   "videoId": "ok--Kz7P604",
-   "cute": 0.82,
-   "species": "panda"
-  },
-  {
    "id": "yt-wYdq5OtPJb4",
    "type": "video",
    "mood": "heal",
@@ -750,8 +771,21 @@
    "time": "2026-11-24T04:00:29.000Z",
    "link": "https://www.youtube.com/watch?v=yO8Vu-pfCvw",
    "videoId": "yO8Vu-pfCvw",
-   "cute": 0.78,
+   "cute": 0.76,
    "species": "panda"
+  },
+  {
+   "id": "yt-_c30usRgjV8",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "귀 모양 바꾸자마자 5가지 동물로 변신하는 아기 고양이",
+   "source": "유튜브 · 댕냥맛집",
+   "time": "2026-11-23T22:00:29.000Z",
+   "link": "https://www.youtube.com/watch?v=_c30usRgjV8",
+   "videoId": "_c30usRgjV8",
+   "cute": 0.35,
+   "species": null
   },
   {
    "id": "yt-erqTbAK2eV0",
@@ -763,7 +797,20 @@
    "time": "2026-11-23T01:50:39.000Z",
    "link": "https://www.youtube.com/watch?v=erqTbAK2eV0",
    "videoId": "erqTbAK2eV0",
-   "cute": 0.75,
+   "cute": 0.71,
+   "species": null
+  },
+  {
+   "id": "yt-OW-bcqbcYz8",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "This Baby's Laugh Is Too Cute! 😂❤️Cutest Baby Ever! Just Look at That Smile! 😍",
+   "source": "유튜브 · Giggles Baby",
+   "time": "2026-11-21T08:56:18.000Z",
+   "link": "https://www.youtube.com/watch?v=OW-bcqbcYz8",
+   "videoId": "OW-bcqbcYz8",
+   "cute": 0.5,
    "species": null
   },
   {
@@ -789,7 +836,7 @@
    "time": "2026-11-19T21:00:22.000Z",
    "link": "https://www.youtube.com/watch?v=fpudtweXpsA",
    "videoId": "fpudtweXpsA",
-   "cute": 0.66,
+   "cute": 0.56,
    "species": null
   },
   {
@@ -806,19 +853,6 @@
    "species": null
   },
   {
-   "id": "yt-3CIWpd6h-XI",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "Gungun Refuses to Make Up #panda #desiighnerpanda #funny #babypanda#pingping#fushuang #cute",
-   "source": "유튜브 · gungunthepanda",
-   "time": "2026-11-18T18:00:19.000Z",
-   "link": "https://www.youtube.com/watch?v=3CIWpd6h-XI",
-   "videoId": "3CIWpd6h-XI",
-   "cute": 0.8,
-   "species": "panda"
-  },
-  {
    "id": "yt-dT0CVnHlRVM",
    "type": "video",
    "mood": "heal",
@@ -828,7 +862,7 @@
    "time": "2026-11-18T13:30:37.000Z",
    "link": "https://www.youtube.com/watch?v=dT0CVnHlRVM",
    "videoId": "dT0CVnHlRVM",
-   "cute": 0.28,
+   "cute": 0.4,
    "species": null
   },
   {
@@ -841,8 +875,21 @@
    "time": "2026-11-18T08:08:04.000Z",
    "link": "https://www.youtube.com/watch?v=TBu7RVhku5I",
    "videoId": "TBu7RVhku5I",
-   "cute": 0.54,
+   "cute": 0.6,
    "species": null
+  },
+  {
+   "id": "yt-5hQXE28jmUo",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "Baby Elephants Are Little Trouble Makers 😂🐘",
+   "source": "유튜브 · Abhishek Decoded",
+   "time": "2026-11-18T07:40:12.000Z",
+   "link": "https://www.youtube.com/watch?v=5hQXE28jmUo",
+   "videoId": "5hQXE28jmUo",
+   "cute": 0.7,
+   "species": "elephant"
   },
   {
    "id": "yt-beA3UjH5bdg",
@@ -854,7 +901,7 @@
    "time": "2026-11-18T03:20:22.000Z",
    "link": "https://www.youtube.com/watch?v=beA3UjH5bdg",
    "videoId": "beA3UjH5bdg",
-   "cute": 0.54,
+   "cute": 0.52,
    "species": null
   },
   {
@@ -867,7 +914,7 @@
    "time": "2026-11-17T21:00:32.000Z",
    "link": "https://www.youtube.com/watch?v=ALXd4smj5Jc",
    "videoId": "ALXd4smj5Jc",
-   "cute": 0.29,
+   "cute": 0.31,
    "species": null
   },
   {
@@ -880,7 +927,7 @@
    "time": "2026-11-17T13:31:01.000Z",
    "link": "https://www.youtube.com/watch?v=eE1EKiFqUhI",
    "videoId": "eE1EKiFqUhI",
-   "cute": 0.17,
+   "cute": 0.15,
    "species": null
   },
   {
@@ -919,7 +966,20 @@
    "time": "2026-11-16T13:09:59.000Z",
    "link": "https://www.youtube.com/watch?v=V86sgGfp_D0",
    "videoId": "V86sgGfp_D0",
-   "cute": 0.62,
+   "cute": 0.58,
+   "species": null
+  },
+  {
+   "id": "yt-Rur9G_Ndazg",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "🐾 Cutest Kitten Moments You Can’t Resist! 😻",
+   "source": "유튜브 · fuuu crazy",
+   "time": "2026-11-14T22:30:30.000Z",
+   "link": "https://www.youtube.com/watch?v=Rur9G_Ndazg",
+   "videoId": "Rur9G_Ndazg",
+   "cute": 0.56,
    "species": null
   },
   {
@@ -932,7 +992,7 @@
    "time": "2026-11-14T02:20:41.000Z",
    "link": "https://www.youtube.com/watch?v=kaU8OKkMYas",
    "videoId": "kaU8OKkMYas",
-   "cute": 0.5,
+   "cute": 0.48,
    "species": null
   },
   {
@@ -945,7 +1005,7 @@
    "time": "2026-11-14T00:33:25.000Z",
    "link": "https://www.youtube.com/watch?v=v3XdjSYffss",
    "videoId": "v3XdjSYffss",
-   "cute": 0.58,
+   "cute": 0.5,
    "species": null
   },
   {
@@ -971,7 +1031,7 @@
    "time": "2026-11-13T13:07:31.000Z",
    "link": "https://www.youtube.com/watch?v=ZWQTOqKf4v4",
    "videoId": "ZWQTOqKf4v4",
-   "cute": 0.58,
+   "cute": 0.52,
    "species": null
   },
   {
@@ -984,33 +1044,7 @@
    "time": "2026-11-11T21:00:18.000Z",
    "link": "https://www.youtube.com/watch?v=lXUbg7SwVoU",
    "videoId": "lXUbg7SwVoU",
-   "cute": 0.66,
-   "species": null
-  },
-  {
-   "id": "yt-GOivZ3U9Dn8",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "The cute cat singing #shorts",
-   "source": "유튜브 · Asef Ali",
-   "time": "2026-11-11T00:59:50.000Z",
-   "link": "https://www.youtube.com/watch?v=GOivZ3U9Dn8",
-   "videoId": "GOivZ3U9Dn8",
-   "cute": 0.68,
-   "species": null
-  },
-  {
-   "id": "yt-kcHuWK-LN2U",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "입양한 새끼 냥이를 본 강아지들의 반응 ㅋㅋ",
-   "source": "유튜브 · 애니멀극장",
-   "time": "2026-11-10T05:00:07.000Z",
-   "link": "https://www.youtube.com/watch?v=kcHuWK-LN2U",
-   "videoId": "kcHuWK-LN2U",
-   "cute": 0.18,
+   "cute": 0.64,
    "species": null
   },
   {
@@ -1023,7 +1057,7 @@
    "time": "2026-11-09T13:06:14.000Z",
    "link": "https://www.youtube.com/watch?v=H4NKhm_BNzg",
    "videoId": "H4NKhm_BNzg",
-   "cute": 0.56,
+   "cute": 0.58,
    "species": null
   },
   {
@@ -1040,6 +1074,19 @@
    "species": "panda"
   },
   {
+   "id": "yt-uBQSmjkIL6I",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "What This Baby Panda Is Really Thinking 💭 #shorts #panda #babypanda #funny #animals",
+   "source": "유튜브 · Gun Gun’s Panda Days",
+   "time": "2026-11-09T11:00:09.000Z",
+   "link": "https://www.youtube.com/watch?v=uBQSmjkIL6I",
+   "videoId": "uBQSmjkIL6I",
+   "cute": 0.7,
+   "species": "panda"
+  },
+  {
    "id": "yt-gPfuRKKpv_E",
    "type": "video",
    "mood": "heal",
@@ -1049,7 +1096,7 @@
    "time": "2026-11-09T10:39:07.000Z",
    "link": "https://www.youtube.com/watch?v=gPfuRKKpv_E",
    "videoId": "gPfuRKKpv_E",
-   "cute": 0.56,
+   "cute": 0.48,
    "species": "elephant"
   },
   {
@@ -1088,7 +1135,7 @@
    "time": "2026-11-06T02:45:00.000Z",
    "link": "https://www.youtube.com/watch?v=UqqDxFcFuKg",
    "videoId": "UqqDxFcFuKg",
-   "cute": 0.3,
+   "cute": 0.26,
    "species": "donkey"
   },
   {
@@ -1102,32 +1149,6 @@
    "link": "https://www.youtube.com/watch?v=wM_2Dhgnow8",
    "videoId": "wM_2Dhgnow8",
    "cute": 0.67,
-   "species": null
-  },
-  {
-   "id": "yt-C78-qvncFjw",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "Cute Animals Baby You Never See it 🥰🐼 #shorts",
-   "source": "유튜브 · FactsMoon",
-   "time": "2026-11-05T11:30:02.000Z",
-   "link": "https://www.youtube.com/watch?v=C78-qvncFjw",
-   "videoId": "C78-qvncFjw",
-   "cute": 0.35,
-   "species": null
-  },
-  {
-   "id": "yt-vYlBN3pAtaM",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "The Dog Had Enough of the Crying! 😂🍼 #cutebaby #funny #baby #babyreaction #Shorts #FunnyPets",
-   "source": "유튜브 · Life With Our Little",
-   "time": "2026-11-05T10:57:23.000Z",
-   "link": "https://www.youtube.com/watch?v=vYlBN3pAtaM",
-   "videoId": "vYlBN3pAtaM",
-   "cute": 0.35,
    "species": null
   }
  ]
