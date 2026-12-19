@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-19T17:00:40.256Z",
+ "updated": "2026-12-19T21:15:01.201Z",
  "items": [
-  {
-   "id": "yt-JkhAUDLMgSQ",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "연못에 홀로 남은 새끼 거위, 강아지를 만나자..",
-   "source": "유튜브 · 뜻밖의짝꿍",
-   "time": "2026-12-19T10:00:26.000Z",
-   "link": "https://www.youtube.com/watch?v=JkhAUDLMgSQ",
-   "videoId": "JkhAUDLMgSQ",
-   "cute": 0,
-   "species": null
-  },
   {
    "id": "nw-aUWtJNVVIWnFUMUpCP29jPTU",
    "type": "news",
@@ -24,6 +11,16 @@
    "time": "2026-12-19T06:09:38.000Z",
    "link": "https://www.geojenews.co.kr/news/articleView.html?idxno=98405",
    "image": "https://cdn.geojenews.co.kr/news/thumbnail/202612/98405_94914_927_v150.jpg"
+  },
+  {
+   "id": "nw-GNmJWSk1aVlE1Y3pBP29jPTU",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "광주 살레여중, 김장김치·목도리에 담은 따뜻한 이웃사랑",
+   "source": "호남교육신문",
+   "time": "2026-12-19T05:46:00.000Z",
+   "link": "https://ihopenews.com/news/articleView.html?idxno=258617"
   },
   {
    "id": "nw-pkeE1GWlZkMHd5Vmc_b2M9NQ",
@@ -66,8 +63,7 @@
    "title": "북구 만덕1동 가온누리어린이집, 원아 가족과 함께하는 따뜻한 이웃돕기",
    "source": "부산일보",
    "time": "2026-12-18T08:05:49.000Z",
-   "link": "https://mobile.busan.com/view/busan/view.php?code=2026121817053052002",
-   "image": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/18/2026121817040313712_m.jpg"
+   "link": "https://mobile.busan.com/view/busan/view.php?code=2026121817053052002"
   },
   {
    "id": "nw-oTWRHTnJlRVoxYkZrP29jPTU",
@@ -92,17 +88,6 @@
    "videoId": "6jkf82B0VEo",
    "cute": 0.63,
    "species": null
-  },
-  {
-   "id": "nw-ZCRVRYWXhOblJTUVE_b2M9NQ",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "안산시, 세인트폴 안산캠퍼스 학생들의 따뜻한 이웃 사랑 실천",
-   "source": "경기탑뉴스",
-   "time": "2026-12-18T01:10:14.000Z",
-   "link": "https://www.ggtopnews.com/mobile/article.html?no=262402",
-   "image": "https://www.ggtopnews.com/data/photos/portnews/202612/20261218091539-4186.jpg"
   },
   {
    "id": "nw-UldWWE5LV1VFeVRsRT9vYz01",
@@ -179,6 +164,19 @@
    "link": "https://www.ibric.org/bric/trend/bio-news.do?mode=view&articleNo=10070198&title=%EA%B8%B0%EC%96%B5%EB%A0%A5+%EB%86%92%EC%9D%B4%EB%8A%94+%EB%87%8C+%EC%86%8D+%E2%80%98%EC%96%B4%EB%A6%B0+%EC%8B%A0%EA%B2%BD%EC%84%B8%ED%8F%AC%E2%80%99%EC%9D%98+%EB%B9%84%EB%B0%80+%ED%92%80%EC%97%88%EB%8B%A4"
   },
   {
+   "id": "yt-yE8Q3SFR3Ow",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "거지 누브와 강아지",
+   "source": "유튜브 · JJAEBEE",
+   "time": "2026-12-17T08:35:17.000Z",
+   "link": "https://www.youtube.com/watch?v=yE8Q3SFR3Ow",
+   "videoId": "yE8Q3SFR3Ow",
+   "cute": 0.3,
+   "species": null
+  },
+  {
    "id": "nw-xaT0hwTlpITm5jVTA_b2M9NQ",
    "type": "news",
    "mood": "heal",
@@ -200,6 +198,19 @@
    "image": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/12/OTbBMjzdQsluPWbJIWPlhusOrQGMNjkI.jpg?ver=1.0"
   },
   {
+   "id": "yt-id1_AZLL6fo",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "자기 딸꾹질에 화내는 아기 강아지ㅋㅋ #아기강아지",
+   "source": "유튜브 · 귀여운고",
+   "time": "2026-12-17T05:15:34.000Z",
+   "link": "https://www.youtube.com/watch?v=id1_AZLL6fo",
+   "videoId": "id1_AZLL6fo",
+   "cute": 0.48,
+   "species": null
+  },
+  {
    "id": "nw-FUmZaVTFCVEZOYVVRP29jPTU",
    "type": "news",
    "mood": "touch",
@@ -207,7 +218,7 @@
    "title": "조마면 유산노인봉사단, 따뜻한 이웃사랑 실천",
    "source": "김천인터넷뉴스",
    "time": "2026-12-17T04:10:00.000Z",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55aXotN3FiS2N2cWZnSURwZlBXMnBWV0kteDVwUFRfbEhGWHRBc3FSR2hvTlN5cC03VTE1bVY4TXYzbHVLZ0pBdTBjOE1YZ0YyMzR3NVdVWDhZdEpaZUhRMGcwVVBNSk5rUERfZU1BTFNaUQ?oc=5"
+   "link": "http://gcinews.com/front/news/view.do?articleId=ARTICLE_00065494"
   },
   {
    "id": "nw-R0l4TkdoeVptZFhUdz9vYz01",
@@ -319,8 +330,7 @@
    "title": "군산 월명상생포럼, 연탄·김치 나눔 봉사로 따뜻한 이웃사랑 실천",
    "source": "군산시 누리집",
    "time": "2026-12-16T06:01:42.000Z",
-   "link": "https://www.gunsan.go.kr/main/m149/view/9837317",
-   "image": "https://www.gunsan.go.kr/www/images/main/intro/logoNew.png"
+   "link": "https://www.gunsan.go.kr/main/m149/view/9837317"
   },
   {
    "id": "yt-CeJCTS0nC88",
@@ -399,7 +409,7 @@
    "time": "2026-12-15T23:39:46.000Z",
    "link": "https://www.youtube.com/watch?v=-yk7rC2IwNY",
    "videoId": "-yk7rC2IwNY",
-   "cute": 0.68,
+   "cute": 0.66,
    "species": null
   },
   {
@@ -416,26 +426,15 @@
    "species": null
   },
   {
-   "id": "nw-ZVYXpKUVprcGtRbWM_b2M9NQ",
+   "id": "nw-WXRhV1J6WmpKVmFYYz9vYz01",
    "type": "news",
    "mood": "laugh",
    "animal": true,
-   "title": "[생글시선]‘OO냥이’ 세태의 씁쓸함",
-   "source": "생글생글",
-   "time": "2026-12-15T11:39:01.000Z",
-   "link": "https://sgsg.hankyung.com/article/202611309586m",
-   "image": "https://img.hankyung.com/photo/202611/01.46591814.1.png"
-  },
-  {
-   "id": "nw-RWYUdWRlJGUTNPVVU_b2M9NQ",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "지역에서 키운 쌀, 이웃의 따뜻한 밥상으로… 안산농협의 상생 나눔",
-   "source": "경기일보",
-   "time": "2026-12-15T09:02:27.000Z",
-   "link": "https://www.kyeonggi.com/article/20261215580357",
-   "image": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/15/.cache/512/20261215580358.jpg"
+   "title": "밤마다 횟집 수족관 터는 '범인'… CCTV 본 사장님 \"기절할 뻔\"",
+   "source": "여수넷통뉴스",
+   "time": "2026-12-15T22:10:00.000Z",
+   "link": "https://www.netongs.com/news/articleView.html?idxno=337024",
+   "image": "https://cdn.netongs.com/news/thumbnail/202612/337024_148468_2318_v150.jpg"
   },
   {
    "id": "nw-Tk1Wa3RpWm5ac1YzTT9vYz01",
@@ -514,6 +513,17 @@
    "time": "2026-12-15T00:49:45.000Z",
    "link": "https://www.vegannews.co.kr/news/article.html?no=422609",
    "image": "https://www.vegannews.co.kr/data/photos/20261251/art_1797295785599.jpg"
+  },
+  {
+   "id": "nw-RkhVMGRtU1VsSFNsRT9vYz01",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "군산 월명상생포럼, 연탄·김치 나눔 봉사로 따뜻한 이웃사랑 실천",
+   "source": "전북제일신문",
+   "time": "2026-12-14T23:46:20.000Z",
+   "link": "https://www.jbjnews.com/news/articleView.html?idxno=334149",
+   "image": "https://cdn.jbjnews.com/news/photo/202612/334149_332739_5506.jpg"
   },
   {
    "id": "nw-ETXRiSGhvTFZWdVJRP29jPTU",
@@ -612,7 +622,7 @@
    "time": "2026-12-13T16:00:31.000Z",
    "link": "https://www.youtube.com/watch?v=JPAtLCDEuZE",
    "videoId": "JPAtLCDEuZE",
-   "cute": 0.38,
+   "cute": 0.4,
    "species": "seal"
   },
   {
@@ -766,7 +776,7 @@
    "time": "2026-12-08T11:43:27.000Z",
    "link": "https://www.youtube.com/watch?v=SRo5Lv2szuI",
    "videoId": "SRo5Lv2szuI",
-   "cute": 0.4,
+   "cute": 0.44,
    "species": null
   },
   {
@@ -948,7 +958,7 @@
    "time": "2026-11-30T23:52:35.000Z",
    "link": "https://www.youtube.com/watch?v=H32eN_7k1BY",
    "videoId": "H32eN_7k1BY",
-   "cute": 0.36,
+   "cute": 0.34,
    "species": null
   },
   {
@@ -965,16 +975,16 @@
    "species": "elephant"
   },
   {
-   "id": "yt-bEnmxek3qSo",
+   "id": "yt-OiPd57jc9Wg",
    "type": "video",
    "mood": "heal",
    "animal": true,
-   "title": "입양 첫날 하루 종일 숨어 있던 강아지, 밤이 되자 #Shorts",
-   "source": "유튜브 · 1분 감동 스토리",
-   "time": "2026-11-30T09:00:14.000Z",
-   "link": "https://www.youtube.com/watch?v=bEnmxek3qSo",
-   "videoId": "bEnmxek3qSo",
-   "cute": 0.55,
+   "title": "아기랑 헤어지기 싫었던 강아지 ㅋㅋ #동물 #강아지",
+   "source": "유튜브 · 애니멀로그",
+   "time": "2026-11-30T10:14:23.000Z",
+   "link": "https://www.youtube.com/watch?v=OiPd57jc9Wg",
+   "videoId": "OiPd57jc9Wg",
+   "cute": 0.15,
    "species": null
   },
   {
@@ -1156,7 +1166,7 @@
    "time": "2026-11-22T17:48:13.000Z",
    "link": "https://www.youtube.com/watch?v=Z8qFtxuKSQo",
    "videoId": "Z8qFtxuKSQo",
-   "cute": 0.16,
+   "cute": 0.18,
    "species": null
   },
   {
@@ -1186,16 +1196,16 @@
    "species": null
   },
   {
-   "id": "yt-fpudtweXpsA",
+   "id": "yt-8yoifnqdYbE",
    "type": "video",
    "mood": "heal",
    "animal": true,
-   "title": "Kung fu pups! 🐶 #puppy #goldenretreivers #dogs #cute #dog #pets #viral #puppyvideos",
-   "source": "유튜브 · Vogee Dog Box",
-   "time": "2026-11-19T21:00:22.000Z",
-   "link": "https://www.youtube.com/watch?v=fpudtweXpsA",
-   "videoId": "fpudtweXpsA",
-   "cute": 0.42,
+   "title": "#shorts #ai #cat #pets #cute",
+   "source": "유튜브 · :: just.irohaa'. ₊ ꒱",
+   "time": "2026-11-20T11:16:03.000Z",
+   "link": "https://www.youtube.com/watch?v=8yoifnqdYbE",
+   "videoId": "8yoifnqdYbE",
+   "cute": 0.47,
    "species": null
   }
  ]
