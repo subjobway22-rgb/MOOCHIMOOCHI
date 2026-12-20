@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20T17:19:13.778Z",
+ "updated": "2026-12-20T21:34:28.374Z",
  "items": [
   {
-   "id": "nw-s5dFluUjRhV05JV0E_b2M9NQ",
+   "id": "nw-RGhMVUROUFNGQlhZdz9vYz01",
    "type": "news",
-   "mood": "heal",
-   "animal": true,
-   "title": "유기견 입양한 조승우 “곰자가 마음의 문 열었을 때 감동”",
-   "source": "JTBC",
-   "time": "2026-12-20T12:24:42.000Z",
-   "link": "https://news.jtbc.co.kr/article/NB12333928",
-   "image": "https://photo.jtbc.co.kr/news/jam_photo/202612/20/28237a93-fd10-4103-a8a1-65b11c7d403e.jpg"
+   "mood": "hope",
+   "animal": false,
+   "title": "집쥐가 사라지자 희귀 조류가 돌아왔다…일본의 섬 생태계 복원 실험",
+   "source": "에너지경제신문",
+   "time": "2026-12-20T21:00:00.000Z",
+   "link": "https://www.ekn.kr/web/view.php?key=20261220025165853",
+   "image": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261220.19f7b8ffc573496ba55fd0a0b4b7c41e_R.png"
   },
   {
    "id": "nw-5kdlRpMTVaamwxWnc_b2M9NQ",
@@ -21,6 +21,19 @@
    "source": "한겨레",
    "time": "2026-12-20T10:19:00.000Z",
    "link": "https://www.hani.co.kr/arti/opinion/column/1292842.html"
+  },
+  {
+   "id": "yt-DR5tPkicY-c",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "아기 펭귄의 첫 거짓말 #펭귄 #유머 #힐링 #동물 #animals #Penguin",
+   "source": "유튜브 · 광광우럭따",
+   "time": "2026-12-20T04:00:13.000Z",
+   "link": "https://www.youtube.com/watch?v=DR5tPkicY-c",
+   "videoId": "DR5tPkicY-c",
+   "cute": 0.47,
+   "species": "penguin"
   },
   {
    "id": "nw-XWWxwWk1FTjBZbXBGP29jPTU",
@@ -34,17 +47,30 @@
    "image": "https://img2.sbs.co.kr/ops_clip_img/2026/12/20/9580ee5c-615e-4533-93dc-f9004793efe1444w640.jpg"
   },
   {
-   "id": "yt-BnLmCW5NvUI",
+   "id": "yt-hh2TtXhfRGU",
    "type": "video",
    "mood": "heal",
    "animal": true,
-   "title": "Mary Had a Little Lamb, But One Kitten Won't Sing",
-   "source": "유튜브 · Dumb On Purpose",
-   "time": "2026-12-19T08:00:13.000Z",
-   "link": "https://www.youtube.com/watch?v=BnLmCW5NvUI",
-   "videoId": "BnLmCW5NvUI",
-   "cute": 0.2,
-   "species": "sheep"
+   "title": "I Was Just Trimming This Cute Kitty’s Nails… 🐱😂",
+   "source": "유튜브 · T-series@002",
+   "time": "2026-12-20T01:00:31.000Z",
+   "link": "https://www.youtube.com/watch?v=hh2TtXhfRGU",
+   "videoId": "hh2TtXhfRGU",
+   "cute": 0.28,
+   "species": null
+  },
+  {
+   "id": "yt-bpMY7TWdvik",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "채터링을 처음본 아기고양이ㅋㅋ",
+   "source": "유튜브 · 냥숏",
+   "time": "2026-12-19T11:45:34.000Z",
+   "link": "https://www.youtube.com/watch?v=bpMY7TWdvik",
+   "videoId": "bpMY7TWdvik",
+   "cute": 0.33,
+   "species": null
   },
   {
    "id": "nw-GNmJWSk1aVlE1Y3pBP29jPTU",
@@ -75,7 +101,8 @@
    "title": "[취재] 귀여운 고양이와의 특별한 인연, 비버롹스 2026에 출전한 '사비 이야기'",
    "source": "게임동아",
    "time": "2026-12-18T10:38:07.000Z",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9fQUtLNnVxeDZLUmRyREJ2ckhDTHFPN25LLUhwNlJJbEZKRHNsZHpZdW1tUFZXcFExaUlUUXBzdFZBVXQz?oc=5"
+   "link": "https://game.donga.com/125675/",
+   "image": "https://game.donga.com/media/__sized__/images/2026/12/18/80d72b0d2e2c43ab-thumbnail-960x540-70.jpg"
   },
   {
    "id": "nw-VkxRVXBEUjB0NU9GST9vYz01",
@@ -98,6 +125,17 @@
    "time": "2026-12-18T08:05:49.000Z",
    "link": "https://mobile.busan.com/view/busan/view.php?code=2026121817053052002",
    "image": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/18/2026121817040313712_m.jpg"
+  },
+  {
+   "id": "nw-RVEyVTBkdlExWktaUT9vYz01",
+   "type": "news",
+   "mood": "laugh",
+   "animal": true,
+   "title": "엔씨 출신 개발자 부부의 도전...먼저 떠난 고양이의 여정 '사비 이야기'",
+   "source": "플레이포럼",
+   "time": "2026-12-18T06:11:16.000Z",
+   "link": "https://www.playforum.net/news/articleView.html?idxno=636175",
+   "image": "https://cdn.playforum.net/news/photo/202612/636175_69457_727.png"
   },
   {
    "id": "nw-NrNGQwOUhibXhuVlE_b2M9NQ",
@@ -186,7 +224,7 @@
    "time": "2026-12-17T11:30:01.000Z",
    "link": "https://www.youtube.com/watch?v=VwGJywzQq4s",
    "videoId": "VwGJywzQq4s",
-   "cute": 0.28,
+   "cute": 0.3,
    "species": null
   },
   {
@@ -230,19 +268,6 @@
    "time": "2026-12-17T06:06:44.000Z",
    "link": "https://www.saegeoje.com/news/articleView.html?idxno=312020",
    "image": "https://cdn.saegeoje.com/news/photo/202612/312020_75075_616.jpg"
-  },
-  {
-   "id": "yt-id1_AZLL6fo",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "자기 딸꾹질에 화내는 아기 강아지ㅋㅋ #아기강아지",
-   "source": "유튜브 · 귀여운고",
-   "time": "2026-12-17T05:15:34.000Z",
-   "link": "https://www.youtube.com/watch?v=id1_AZLL6fo",
-   "videoId": "id1_AZLL6fo",
-   "cute": 0.48,
-   "species": null
   },
   {
    "id": "nw-FUmZaVTFCVEZOYVVRP29jPTU",
@@ -299,6 +324,17 @@
    "image": "https://newsimg.hankookilbo.com/2026/12/16/e78ce323-b70c-4c38-8a86-f173f6230d34.png"
   },
   {
+   "id": "nw-SlpUazUyTVdaSFVtMD9vYz01",
+   "type": "news",
+   "mood": "heal",
+   "animal": true,
+   "title": "폭스바겐코리아, 아틀라스에 사료 400kg 싣고 유기견 보호 활동 지원",
+   "source": "글로벌이코노믹",
+   "time": "2026-12-16T13:34:55.000Z",
+   "link": "https://www.g-enews.com/article/Economy/2026/12/20261216222815196731a5c2dd38_1",
+   "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=202612162233050024831a5c2dd38218237203104.jpg"
+  },
+  {
    "id": "nw-JRZUc1VGFubEpUR2M_b2M9NQ",
    "type": "news",
    "mood": "laugh",
@@ -306,7 +342,8 @@
    "title": "라방서 \"강아지 팝니다~\"…‘편법 분양’ 제재 못 하는 이유",
    "source": "JTBC",
    "time": "2026-12-16T13:26:28.000Z",
-   "link": "https://news.jtbc.co.kr/video/NB12333328"
+   "link": "https://news.jtbc.co.kr/video/NB12333328",
+   "image": "https://thumb.jtbc.co.kr/photo/r600x0/news/cms/etc/2026/12/16/20261216192500913001.jpg"
   },
   {
    "id": "yt-JF-N1cOCw8c",
@@ -331,7 +368,7 @@
    "time": "2026-12-16T10:48:10.000Z",
    "link": "https://www.youtube.com/watch?v=882Yc4UCvA8",
    "videoId": "882Yc4UCvA8",
-   "cute": 0.28,
+   "cute": 0.29,
    "species": "rabbit"
   },
   {
@@ -354,6 +391,19 @@
    "time": "2026-12-16T06:01:42.000Z",
    "link": "https://www.gunsan.go.kr/main/m149/view/9837317",
    "image": "https://www.gunsan.go.kr/www/images/main/intro/logoNew.png"
+  },
+  {
+   "id": "yt-CeJCTS0nC88",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "Cute dog 😱",
+   "source": "유튜브 · MV Recap YT",
+   "time": "2026-12-16T05:58:02.000Z",
+   "link": "https://www.youtube.com/watch?v=CeJCTS0nC88",
+   "videoId": "CeJCTS0nC88",
+   "cute": 0.25,
+   "species": null
   },
   {
    "id": "nw-KVmFYRjZYM1k1Y0RFP29jPTU",
@@ -388,17 +438,6 @@
    "link": "https://www.timenews.co.kr/article/1794698"
   },
   {
-   "id": "nw-aEZTblpYZUc5Nlh6QT9vYz01",
-   "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "용인 ‘특례명예시민’ 쌍둥이 판다 루이바오·후이바오, 에버랜드 떠나 중국행…이상일 시장 환송",
-   "source": "대한경제",
-   "time": "2026-12-16T01:50:37.000Z",
-   "link": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612151837148650466",
-   "image": "https://image.dnews.co.kr/photo/photo/2026/12/15/202612151837148650466-2-713615.JPG"
-  },
-  {
    "id": "nw-wTjJGc1dYaFJYM2huP29jPTU",
    "type": "news",
    "mood": "heal",
@@ -419,7 +458,7 @@
    "time": "2026-12-15T23:39:46.000Z",
    "link": "https://www.youtube.com/watch?v=-yk7rC2IwNY",
    "videoId": "-yk7rC2IwNY",
-   "cute": 0.58,
+   "cute": 0.66,
    "species": null
   },
   {
@@ -511,7 +550,7 @@
    "title": "개의 ‘윙크’?…반려인 눈 깜빡이면, 개는 더 자주 눈 깜빡인다",
    "source": "한겨레",
    "time": "2026-12-15T06:17:00.000Z",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLV3JZenRNdGJ3N0pMQ3lZVHM5OWpLblJ3WUhSV0QwT3NwLVRSeDBvdjJ4TGQzd3JfMVZXUnRzSU9uY1F5eU1LRWl6QmZmV0RGeU9HRTdYZkFndzNmQ2o3Qi1KNjUtLUZFQjltRkhRcDBtVEJSX0E0RTFR?oc=5"
+   "link": "https://www.hani.co.kr/arti/animalpeople/companion_animal/1274941.html"
   },
   {
    "id": "nw-pka0o0VFhkR1ZESjM_b2M9NQ",
@@ -569,7 +608,7 @@
    "time": "2026-12-14T22:04:41.000Z",
    "link": "https://www.youtube.com/watch?v=cL7QphbXLJg",
    "videoId": "cL7QphbXLJg",
-   "cute": 0.56,
+   "cute": 0.58,
    "species": "deer"
   },
   {
@@ -593,7 +632,20 @@
    "time": "2026-12-14T10:10:43.000Z",
    "link": "https://www.youtube.com/watch?v=fZtPs49433E",
    "videoId": "fZtPs49433E",
-   "cute": 0.66,
+   "cute": 0.62,
+   "species": null
+  },
+  {
+   "id": "yt-bEaAl-gNsHg",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "그림 그리는 아기 옆, 골든이 노린 것",
+   "source": "유튜브 · 반려의 정석",
+   "time": "2026-12-14T08:31:26.000Z",
+   "link": "https://www.youtube.com/watch?v=bEaAl-gNsHg",
+   "videoId": "bEaAl-gNsHg",
+   "cute": 0.5,
    "species": null
   },
   {
@@ -671,7 +723,7 @@
    "time": "2026-12-13T16:00:31.000Z",
    "link": "https://www.youtube.com/watch?v=JPAtLCDEuZE",
    "videoId": "JPAtLCDEuZE",
-   "cute": 0.28,
+   "cute": 0.36,
    "species": "seal"
   },
   {
@@ -698,6 +750,19 @@
    "link": "https://www.youtube.com/watch?v=o1JfM2As7f4",
    "videoId": "o1JfM2As7f4",
    "cute": 0.24,
+   "species": null
+  },
+  {
+   "id": "yt-cYcn5O-ceZg",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "아기 강아지들의 배변 훈련 #강아지 #귀여운강아지 #배변훈련 #shorts #동물",
+   "source": "유튜브 · 길거리캐스팅",
+   "time": "2026-12-11T09:41:15.000Z",
+   "link": "https://www.youtube.com/watch?v=cYcn5O-ceZg",
+   "videoId": "cYcn5O-ceZg",
+   "cute": 0.26,
    "species": null
   },
   {
@@ -736,7 +801,7 @@
    "time": "2026-12-08T14:20:08.000Z",
    "link": "https://www.youtube.com/watch?v=KKWcphY17xA",
    "videoId": "KKWcphY17xA",
-   "cute": 0.66,
+   "cute": 0.68,
    "species": "panda"
   },
   {
@@ -749,7 +814,7 @@
    "time": "2026-12-08T11:43:27.000Z",
    "link": "https://www.youtube.com/watch?v=SRo5Lv2szuI",
    "videoId": "SRo5Lv2szuI",
-   "cute": 0.42,
+   "cute": 0.5,
    "species": null
   },
   {
@@ -788,7 +853,7 @@
    "time": "2026-12-07T03:30:38.000Z",
    "link": "https://www.youtube.com/watch?v=cKwrEnSlKjs",
    "videoId": "cKwrEnSlKjs",
-   "cute": 0.48,
+   "cute": 0.52,
    "species": null
   },
   {
@@ -802,6 +867,19 @@
    "link": "https://www.youtube.com/watch?v=rGwSw_J2W6A",
    "videoId": "rGwSw_J2W6A",
    "cute": 0.26,
+   "species": null
+  },
+  {
+   "id": "yt-QyndFhpbvt4",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "Cute dog , cute puppy ( #shorts #shortvideo #short #pets",
+   "source": "유튜브 · Huy Duong Quang",
+   "time": "2026-12-06T11:11:05.000Z",
+   "link": "https://www.youtube.com/watch?v=QyndFhpbvt4",
+   "videoId": "QyndFhpbvt4",
+   "cute": 0.33,
    "species": null
   },
   {
@@ -853,7 +931,7 @@
    "time": "2026-12-04T22:00:30.000Z",
    "link": "https://www.youtube.com/watch?v=MI4oOclvH_o",
    "videoId": "MI4oOclvH_o",
-   "cute": 0.74,
+   "cute": 0.78,
    "species": null
   },
   {
@@ -892,7 +970,7 @@
    "time": "2026-12-02T09:30:16.000Z",
    "link": "https://www.youtube.com/watch?v=SOnPfpFgQug",
    "videoId": "SOnPfpFgQug",
-   "cute": 0.42,
+   "cute": 0.44,
    "species": null
   },
   {
@@ -905,7 +983,7 @@
    "time": "2026-11-30T23:52:35.000Z",
    "link": "https://www.youtube.com/watch?v=H32eN_7k1BY",
    "videoId": "H32eN_7k1BY",
-   "cute": 0.32,
+   "cute": 0.38,
    "species": null
   },
   {
@@ -918,7 +996,7 @@
    "time": "2026-11-30T23:22:24.000Z",
    "link": "https://www.youtube.com/watch?v=N84MCT3LykI",
    "videoId": "N84MCT3LykI",
-   "cute": 0.68,
+   "cute": 0.66,
    "species": "elephant"
   },
   {
@@ -944,7 +1022,7 @@
    "time": "2026-11-29T15:00:16.000Z",
    "link": "https://www.youtube.com/watch?v=CnWHxO_9llE",
    "videoId": "CnWHxO_9llE",
-   "cute": 0.52,
+   "cute": 0.54,
    "species": null
   },
   {
@@ -996,7 +1074,7 @@
    "time": "2026-11-27T21:00:11.000Z",
    "link": "https://www.youtube.com/watch?v=ktOLU-rPMj8",
    "videoId": "ktOLU-rPMj8",
-   "cute": 0.34,
+   "cute": 0.36,
    "species": "rabbit"
   },
   {
@@ -1009,7 +1087,7 @@
    "time": "2026-11-27T17:43:46.000Z",
    "link": "https://www.youtube.com/watch?v=_rM0jlRTxOA",
    "videoId": "_rM0jlRTxOA",
-   "cute": 0.56,
+   "cute": 0.58,
    "species": null
   },
   {
@@ -1048,7 +1126,7 @@
    "time": "2026-11-25T12:12:26.000Z",
    "link": "https://www.youtube.com/watch?v=gT-fi95SEjM",
    "videoId": "gT-fi95SEjM",
-   "cute": 0.56,
+   "cute": 0.54,
    "species": "elephant"
   },
   {
@@ -1074,7 +1152,7 @@
    "time": "2026-11-24T04:00:29.000Z",
    "link": "https://www.youtube.com/watch?v=yO8Vu-pfCvw",
    "videoId": "yO8Vu-pfCvw",
-   "cute": 0.66,
+   "cute": 0.8,
    "species": "panda"
   },
   {
@@ -1087,7 +1165,7 @@
    "time": "2026-11-23T20:00:05.000Z",
    "link": "https://www.youtube.com/watch?v=qE9KDTosq3o",
    "videoId": "qE9KDTosq3o",
-   "cute": 0.8,
+   "cute": 0.86,
    "species": "panda"
   },
   {
