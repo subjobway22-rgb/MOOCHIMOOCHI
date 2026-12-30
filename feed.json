@@ -1,26 +1,68 @@
 {
- "updated": "2026-12-29T19:55:42.369Z",
+ "updated": "2026-12-30T06:16:32.823Z",
  "items": [
   {
-   "id": "nw-VlZXRk5PUkVSeU16TT9vYz01",
+   "id": "nw-QwYUVKTkxWaDJOWGM_b2M9NQ",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "[포토뉴스]노암동 영동그리스도의 교회, 3년째 이어가는 따뜻한 이웃사랑",
+   "source": "강원일보",
+   "time": "2026-12-30T06:07:13.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ueklfaV9qaU5aczVXSEZVZmJQQzNNYTBQN1VHeUNOTUVmS3RDQnFCdzJvaXNtMmJ6QnNRODNIOU4zWHJELXQ4Qm5COTNLenZmajd0aEJNLVh2NXc?oc=5"
+  },
+  {
+   "id": "nw-GU2NDMTNjbE5QUWtFP29jPTU",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "[미담/나눔] 연말연시 영주시 읍면동 곳곳에 이어지는 따뜻한 이웃사랑",
+   "source": "이로운넷",
+   "time": "2026-12-30T03:26:43.000Z",
+   "link": "https://www.eroun.net/news/articleView.html?idxno=101017",
+   "image": "https://cdn.eroun.net/news/thumbnail/202612/101017_159811_529_v150.jpg"
+  },
+  {
+   "id": "nw-daUlEyNXJVRmxmZHc_b2M9NQ",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "남후면지역사회보장협의체, ‘따뜻한 겨울나기’ 행사로 이웃사랑 실천",
+   "source": "데일리대구경북뉴스",
+   "time": "2026-12-30T01:38:04.000Z",
+   "link": "https://www.dailydgnews.com/news/article.html?no=274119",
+   "image": "https://www.dailydgnews.com/data/photos/20261253/art_17985946589071_c64567.jpg"
+  },
+  {
+   "id": "nw-WXhTMFpZVlhadk5FRT9vYz01",
    "type": "news",
    "mood": "hope",
    "animal": false,
-   "title": "민물가마우지, 유해야생동물 지정 추진",
-   "source": "서울Pn",
-   "time": "2026-12-29T13:42:30.000Z",
-   "link": "https://go.seoul.co.kr/news/prnewsView.php?id=315846&section=b_sec_1&page=3172",
-   "image": "https://imggo.seoul.co.kr/img/go_share.png"
+   "title": "[논문읽기] 몸에 붙이는 AI 패치로 방광 속 소변량 측정…초음파와 유사한 정확도 확인",
+   "source": "안티에이징뉴스",
+   "time": "2026-12-29T21:30:34.000Z",
+   "link": "https://medichacha.co.kr/View.aspx?No=4377823",
+   "image": "https://cdn.coenworks.com/Files/377/News/202612/6783_20261229094904698.jpg"
   },
   {
-   "id": "nw-5ZazlVT1hodGJGbzA_b2M9NQ",
+   "id": "nw-xRXdabTkwUjI1MVVRP29jPTU",
    "type": "news",
-   "mood": "laugh",
+   "mood": "heal",
    "animal": true,
-   "title": "[포토] 판다 테마 모노레일, 충칭서 첫 운행",
-   "source": "인민망",
-   "time": "2026-12-29T08:32:15.000Z",
-   "link": "https://kr.people.com.cn/n3/2026/1229/c203281-20534203.html"
+   "title": "노원구, ‘애니멀 호딩’ 고양이 45마리 구조…보호자 회복 지원도",
+   "source": "서울경제",
+   "time": "2026-12-29T13:56:12.000Z",
+   "link": "https://www.sedaily.com/article/20132383"
+  },
+  {
+   "id": "nw-pHTkdodU1ucEpVVUU_b2M9NQ",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "군산 흥남동 화진마트 앤 물류, 연말마다 이어지는 따뜻한 이웃사랑",
+   "source": "전라매일",
+   "time": "2026-12-29T06:32:00.000Z",
+   "link": "http://m.jlmaeil.com/view.php?idx=309891"
   },
   {
    "id": "nw-RkZpVTBsQ05HUk9kZz9vYz01",
@@ -50,8 +92,7 @@
    "title": "나주시 다시면에 연말연시 따뜻한 이웃사랑 이어져",
    "source": "뉴스21 통신",
    "time": "2026-12-29T04:05:13.000Z",
-   "link": "https://www.news21tongsin.co.kr/news/314320",
-   "image": "https://www.news21tongsin.co.kr/data/file/logo/1935654343_ilvxghzw_open_graph.png"
+   "link": "https://www.news21tongsin.co.kr/news/314320"
   },
   {
    "id": "nw-5dGFtcFJSV0kxT1ZrP29jPTU",
@@ -61,8 +102,7 @@
    "title": "동두천시 보산동 새마을부녀회, 사랑의 밑반찬으로 매월 따뜻한 이웃사랑 실천",
    "source": "경인신문",
    "time": "2026-12-29T03:30:14.000Z",
-   "link": "https://www.asn24.com/news/articleView.html?idxno=552602",
-   "image": "https://cdn.asn24.com/news/thumbnail/202608/552602_566834_3009_v150.jpg"
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84S0dJUWFYa0tlcG5PeGJLNlFBdG4xYk90SjBKRmw3Wm9sNDNkSkdzc0Y1b2dHcWc0a0pWWVhPeDNYWnNQSER3NF9PZE80V0UzRHV5MXRpeFNTcFo4ZE9tampRRWI1OVk?oc=5"
   },
   {
    "id": "nw-VzAzWTBoeGJtOUJiQT9vYz01",
@@ -74,6 +114,28 @@
    "time": "2026-12-29T03:10:03.000Z",
    "link": "https://www.dongbuknews.com/news/articleView.html?idxno=8066",
    "image": "https://cdn.dongbuknews.com/news/thumbnail/202612/8066_9379_0929_v150.jpg"
+  },
+  {
+   "id": "nw-FWblowTmpNdFltWnY_b2M9NQ",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "“이웃돕기 성금으로 따뜻한 겨울나기”···강원 고성군 ‘난방유 쿠폰’ 100가구 지원",
+   "source": "경향신문",
+   "time": "2026-12-29T02:56:00.000Z",
+   "link": "https://www.khan.co.kr/article/202612291156001",
+   "image": "https://img.khan.co.kr/news/2026/12/29/news-p.v1.20261229.5f55702c1547461e9fac37b70689f771_P1.jpg"
+  },
+  {
+   "id": "nw-aG1RazB6WkcxMVRsRT9vYz01",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "고창군 상하면 면민회·농기계협회, 따뜻한 이웃사랑 실천",
+   "source": "전북제일신문",
+   "time": "2026-12-28T23:40:54.000Z",
+   "link": "https://www.jbjnews.com/news/articleView.html?idxno=335519",
+   "image": "https://cdn.jbjnews.com/news/photo/202612/335519_334124_5005.jpg"
   },
   {
    "id": "nw-xaQlRWbExPRTlvZHc_b2M9NQ",
@@ -97,6 +159,17 @@
    "link": "https://www.ggpyeonghwa.com/644399"
   },
   {
+   "id": "nw-WZURFeWVFZEVSVVpoP29jPTU",
+   "type": "news",
+   "mood": "heal",
+   "animal": true,
+   "title": "노원구, 애니멀호딩 45마리 고양이 구조 완료… 민관 협력으로 보호자 일상 회복 지원",
+   "source": "피디언뉴스",
+   "time": "2026-12-28T22:36:22.000Z",
+   "link": "https://www.pedien.com/html/view.php?idx=1295539",
+   "image": "https://www.pedien.com/FileData/news/202612/20261229_88CFA4E81ACD244D.jpg"
+  },
+  {
    "id": "nw-JPRE4wT0RSU1p6VkY_b2M9NQ",
    "type": "news",
    "mood": "heal",
@@ -104,8 +177,7 @@
    "title": "고양이 45마리 구조부터 보호자의 일상회복까지…노원구 “민관협력으로 ‘애니멀 호딩’ 사례 해결”",
    "source": "문화일보",
    "time": "2026-12-28T21:43:24.000Z",
-   "link": "https://www.munhwa.com/article/11641804",
-   "image": "https://wimg.munhwa.com/news/cms/2026/12/29/news-p.v1.20261229.a212ed4f30a548c598be3d9d5050d45e_R.jpeg"
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WTm1KZ0htR0ZFM0pSY0ZyXzR2WmJkZjFOM01nQlZ6Tm1QcDd6WGNyWHBnbTJtZHZsdWN4X1pQWWV5UUhEZTNRODN0ODRSZzVF?oc=5"
   },
   {
    "id": "nw-hGNlpFazRVblJ1YXc_b2M9NQ",
@@ -118,27 +190,6 @@
    "link": "https://www.seattlen.com/hot/105987"
   },
   {
-   "id": "nw-VTkRjVmswTjIxVWNnP29jPTU",
-   "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "캣걸 레이지: Claws of Fury",
-   "source": "인벤",
-   "time": "2026-12-28T15:14:26.000Z",
-   "link": "https://www.inven.co.kr/webzine/calendar/game/14433",
-   "image": "https://static.inven.co.kr/column/webzine3/gamelogo/2026/i1979439729.jpg"
-  },
-  {
-   "id": "nw-JsYlcxalpGRmxVVkU_b2M9NQ",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "㈜장수레저, 장수군 계남면에 따뜻한 이웃사랑 실천",
-   "source": "전라매일",
-   "time": "2026-12-28T08:25:00.000Z",
-   "link": "http://m.jlmaeil.com/view.php?idx=309844"
-  },
-  {
    "id": "nw-EaEJhalIzYmxsQ2R3P29jPTU",
    "type": "news",
    "mood": "touch",
@@ -146,7 +197,18 @@
    "title": "삼계탕 한 그릇에 담은 따뜻한 이웃사랑",
    "source": "김천인터넷뉴스",
    "time": "2026-12-28T07:01:00.000Z",
-   "link": "http://gcinews.com/front/news/view.do?articleId=ARTICLE_00065724"
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56MUlyd3BibFBIRHh1QTVObDJUTl9DYWRxckY3UGYzWEtjZWNtQ1ZBd2dNUU1OQmkwTWRLR19sTGZ2eTl5dGxxcGhRYXR5emRFZEtqVmtlODg2NmVZZHdXZThOcTBQSVp6dDhBajR3bllCdw?oc=5"
+  },
+  {
+   "id": "nw-FkNWJGOTJTMWt3TkE_b2M9NQ",
+   "type": "news",
+   "mood": "heal",
+   "animal": true,
+   "title": "\"살리려고 구조했는데\"…10마리 중 7마리 죽는 김해 위탁 동물보호소",
+   "source": "이데일리",
+   "time": "2026-12-28T06:56:09.000Z",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=03486646645683112&mediaCodeNo=257",
+   "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122801003317300347701.jpg"
   },
   {
    "id": "nw-1Oc1ZqQmZWa3QyY2c_b2M9NQ",
@@ -159,111 +221,17 @@
    "link": "http://m.kimcheon.co.kr/view.php?idx=95095"
   },
   {
-   "id": "nw-aTlJVWnZSbFJZY1RRP29jPTU",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "대청어린이집, '사랑의 라면' 따뜻한 이웃사랑 실천",
-   "source": "영남매일",
-   "time": "2026-12-28T05:26:10.000Z",
-   "link": "https://www.ynnews.kr/news/articleView.html?idxno=248481"
-  },
-  {
-   "id": "nw-yVTNoVk9EZHdNM05CP29jPTU",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "이삭어린이집, 아이들의 따뜻한 마음 모아 이웃사랑 실천",
-   "source": "한산신문",
-   "time": "2026-12-28T05:23:26.000Z",
-   "link": "https://www.hansannews.com/news/articleView.html?idxno=108890",
-   "image": "https://cdn.hansannews.com/news/thumbnail/202612/108890_418809_2145_v150.jpg"
-  },
-  {
-   "id": "nw-mUTBkS1VVaENNSEIzP29jPTU",
-   "type": "news",
-   "mood": "laugh",
+   "id": "yt-BXeHw2_-Pkw",
+   "type": "video",
+   "mood": "heal",
    "animal": true,
-   "title": "러시아 유학생 마리나, 중국 전통 밀짚 공예에 빠지다! 밀짚이 판다로 변신하는 과정",
-   "source": "유스연합",
-   "time": "2026-12-28T02:58:51.000Z",
-   "link": "https://www.youthassembly.kr/news/1088603",
-   "image": "https://img.ehom.kr/news/2026/12/28/ffe03ca4751fe7bcb2e31a91ce539acc115816_thumb.jpg"
-  },
-  {
-   "id": "nw-tYkV0SVdsQlRSVXRCP29jPTU",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "고사리손으로 모은 햇반 516개… 영종 호반숲속어린이집, 따뜻한 이웃사랑",
-   "source": "영종뉴스",
-   "time": "2026-12-28T01:58:08.000Z",
-   "link": "https://www.yeongjong.co.kr/news/articleView.html?idxno=21661"
-  },
-  {
-   "id": "nw-ZDZSVWRHVFdKQlkyRT9vYz01",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "우리동네 '아름다운 동행가게', 이웃에게 따뜻한 안부를 건네다",
-   "source": "서울특별시",
-   "time": "2026-12-28T00:31:00.000Z",
-   "link": "https://mediahub.seoul.go.kr/archives/2020436",
-   "image": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/12/SHLbRVxHCKWOTbGSxDceUJENreCdFbOG.jpg?ver=1.0"
-  },
-  {
-   "id": "nw-VnFhWFZ4YlRFMFlrRT9vYz01",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "미장하나어린이집, 따뜻한 이웃사랑 실천",
-   "source": "전북제일신문",
-   "time": "2026-12-27T23:38:24.000Z",
-   "link": "https://www.jbjnews.com/news/articleView.html?idxno=335371",
-   "image": "https://cdn.jbjnews.com/news/photo/202612/335371_333985_4506.jpg"
-  },
-  {
-   "id": "nw-B6ZUhBeVRtNW1VV3M_b2M9NQ",
-   "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "[잇슈 SNS] “살아남다니 놀라워”…‘세계 최초’ 새하얀 판다, 야생서 9살 맞아",
-   "source": "KBS 뉴스",
-   "time": "2026-12-27T22:33:00.000Z",
-   "link": "https://news.kbs.co.kr/news/view.do?ncd=8749244"
-  },
-  {
-   "id": "nw-zZW1veVVXb3hWbEJKP29jPTU",
-   "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "폰케이스 타이쿤: DIY 샵 무료 온라인 게임",
-   "source": "FRVR",
-   "time": "2026-12-27T15:16:15.000Z",
-   "link": "https://frvr.com/ko/play/phonecasetycoon/",
-   "image": "https://cdn.developers.frvr.com/assets/GOMLMG0-banner_1200x627-xwkPv06hXA7SFleAwU3XXfGI.png"
-  },
-  {
-   "id": "nw-V3BGUTBFMlJqaHFidz9vYz01",
-   "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "허경환, ♥예비신부에 첫눈에 반했나?..\"자리 뜨고 싶은데 못 떠나\" (허경환)",
-   "source": "조선일보",
-   "time": "2026-12-27T14:41:00.000Z",
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MRTGKOBUGY3WCM3DHBTGEM3EME/",
-   "image": "https://www.chosun.com/resizer/v2/GM2DQNBUMQZGKMLBGUZWMMRQMI.png?auth=84fa2236235aad4b27fe6362818bfbae6dd90b3d813a99c3ef4ebc4d4fd884b7&width=650&height=341&smart=true"
-  },
-  {
-   "id": "nw-NUhiR1pMV25Bd1kwRT9vYz01",
-   "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "일본 시장의 '샴 고양이 비서'",
-   "source": "Vietnam.vn",
-   "time": "2026-12-27T10:07:39.000Z",
-   "link": "https://www.vietnam.vn/ko/thu-ky-meo-xiem-cua-thi-truong-nhat-ban",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/27/1798363723053_news-pv12026122262f80a1706d94597a9b1814fb-jpg.webp"
+   "title": "Ranking The CUTEST baby penguins Core! 🐧 #cuteanimals #penguin #shorts",
+   "source": "유튜브 · MichuRanks",
+   "time": "2026-12-27T13:00:36.000Z",
+   "link": "https://www.youtube.com/watch?v=BXeHw2_-Pkw",
+   "videoId": "BXeHw2_-Pkw",
+   "cute": 0.68,
+   "species": "penguin"
   },
   {
    "id": "yt-4kJMLya_Y-o",
@@ -279,28 +247,14 @@
    "species": null
   },
   {
-   "id": "nw-xb3dkSFF3WkVNdFVRP29jPTU",
+   "id": "nw-EZEd4UE9VRnpTMWxCP29jPTU",
    "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "고양이로 변신한 앤더블…깜찍 '보핍보핍' 연습 영상 선물",
-   "source": "전자신문",
-   "time": "2026-12-27T03:02:09.000Z",
-   "link": "https://www.etnews.com/20261227000079",
-   "image": "https://img.etnews.com/news/article/2026/12/27/article_27120154845335.jpeg"
-  },
-  {
-   "id": "yt-PnqRY-do31E",
-   "type": "video",
    "mood": "heal",
    "animal": true,
-   "title": "고개를 돌리자 눈을 맞춰주는 아기냥이ㅋ #고양이 #동물",
-   "source": "유튜브 · 유니집",
-   "time": "2026-12-27T02:00:18.000Z",
-   "link": "https://www.youtube.com/watch?v=PnqRY-do31E",
-   "videoId": "PnqRY-do31E",
-   "cute": 0.62,
-   "species": null
+   "title": "TV 동물농장 : 이연복×한재웅, 식욕 없는 강아지들 위해 뭉친 개벤져스",
+   "source": "programs.sbs.co.kr",
+   "time": "2026-12-27T01:55:40.000Z",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MQ3dxZ0hUcDIxTE5GejQ3NmsyUHZwMVd6Q1Nha3hYTkQ0WHk0UjlFdmVmRW5rdTJWb2QxZXB5YjZtS0F1SGlXN0tYWExaS21QQmhrcERCOTZTY3JGZTItV2ZpSFFfUm1BVmhRNEVDdGxPOUFzS1lB?oc=5"
   },
   {
    "id": "yt-78FFYfjfqFs",
@@ -312,7 +266,7 @@
    "time": "2026-12-26T15:46:20.000Z",
    "link": "https://www.youtube.com/watch?v=78FFYfjfqFs",
    "videoId": "78FFYfjfqFs",
-   "cute": 0.48,
+   "cute": 0.32,
    "species": null
   },
   {
@@ -338,19 +292,8 @@
    "time": "2026-12-26T13:01:17.000Z",
    "link": "https://www.youtube.com/watch?v=wy1dUGvmxFE",
    "videoId": "wy1dUGvmxFE",
-   "cute": 0.38,
+   "cute": 0.4,
    "species": null
-  },
-  {
-   "id": "nw-WmtiMG94UzFocllVRT9vYz01",
-   "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "\"가방 속 인형·키체인은 모두 팬들의 선물\" 결승 오른 안드레예바 일문일답",
-   "source": "테니스코리아",
-   "time": "2026-12-26T12:49:15.000Z",
-   "link": "https://www.tennis.co.kr/news/articleView.html?idxno=54563",
-   "image": "https://cdn.tennis.co.kr/news/photo/202612/54563_61502_4526.png"
   },
   {
    "id": "yt-kOjs__9nqIo",
@@ -362,7 +305,7 @@
    "time": "2026-12-25T22:00:28.000Z",
    "link": "https://www.youtube.com/watch?v=kOjs__9nqIo",
    "videoId": "kOjs__9nqIo",
-   "cute": 0.3,
+   "cute": 0.28,
    "species": null
   },
   {
@@ -375,19 +318,8 @@
    "time": "2026-12-25T13:00:38.000Z",
    "link": "https://www.youtube.com/watch?v=K4eNECumflI",
    "videoId": "K4eNECumflI",
-   "cute": 0.64,
+   "cute": 0.6,
    "species": "elephant"
-  },
-  {
-   "id": "nw-WFEzTTBSQ1ptMVNVUT9vYz01",
-   "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "고양이도 보는 ‘씰룩’…넷플릭스 1위 이어 SNS 4400만뷰 화제",
-   "source": "뉴스탭",
-   "time": "2026-12-25T08:00:00.000Z",
-   "link": "https://www.newstap.co.kr/news/articleView.html?idxno=334427",
-   "image": "https://cdn.newstap.co.kr/news/photo/202609/334427_444199_5927.jpg"
   },
   {
    "id": "nw-ek9FdE5ZVnBSVTJkTj9vYz01",
@@ -410,7 +342,7 @@
    "time": "2026-12-24T12:51:46.000Z",
    "link": "https://www.youtube.com/watch?v=_pC_PTRFX50",
    "videoId": "_pC_PTRFX50",
-   "cute": 0.68,
+   "cute": 0.72,
    "species": null
   },
   {
@@ -421,8 +353,7 @@
    "title": "유기견과 장애인은 친구가 될 수 없을까",
    "source": "에이블뉴스",
    "time": "2026-12-24T08:44:00.000Z",
-   "link": "https://www.ablenews.co.kr/news/articleView.html?idxno=231601",
-   "image": "https://cdn.ablenews.co.kr/news/thumbnail/202606/231601_128286_576_v150.jpg"
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WV1BxcklZVjNnOG1TemZBLVpIXzBic1lGR2dBQmI2eThEeDZCeFJqTEZNSHk0UkNPSWFfQ0JHTXZEUWVtcExCQXRjVi1LSkk1M19kUjcwS2RpYVNKTXNLVlRqYUcydzNBbzJvaElR0gFyQVVfeXFMTmowQ24zdllnTWdZbEVjdG5nbklybUMyRXZ3TF9tdm5YV1RtRDdidWRuc29PQzFnQ1pmSUNjZkwtaU5yM0lyaTBnNUVaSjZRcV84azlBMnkyWjFRSG5iQ2J4N3k2R2V2ME1lX0x2QkJVTVFn?oc=5"
   },
   {
    "id": "yt-adl8b8w2pxk",
@@ -434,7 +365,7 @@
    "time": "2026-12-24T07:25:59.000Z",
    "link": "https://www.youtube.com/watch?v=adl8b8w2pxk",
    "videoId": "adl8b8w2pxk",
-   "cute": 0.47,
+   "cute": 0.46,
    "species": null
   },
   {
@@ -447,7 +378,7 @@
    "time": "2026-12-24T06:32:39.000Z",
    "link": "https://www.youtube.com/watch?v=uxeDlcVuHs4",
    "videoId": "uxeDlcVuHs4",
-   "cute": 0.22,
+   "cute": 0.2,
    "species": null
   },
   {
@@ -505,7 +436,7 @@
    "time": "2026-12-23T10:09:17.000Z",
    "link": "https://www.youtube.com/watch?v=akombiMlRgo",
    "videoId": "akombiMlRgo",
-   "cute": 0.94,
+   "cute": 0.74,
    "species": null
   },
   {
@@ -531,28 +462,6 @@
    "time": "2026-12-23T08:00:00.000Z",
    "link": "https://www.newsspirit.kr/news/articleView.html?idxno=31600",
    "image": "https://cdn.newsspirit.kr/news/photo/202608/31600_34182_3918.png"
-  },
-  {
-   "id": "nw-bTV4TlZFMWFGZDBhdz9vYz01",
-   "type": "news",
-   "mood": "heal",
-   "animal": true,
-   "title": "'나만 없어 강아지' 유기견 입양한 스타들…오연수·김나영·이주승이 털어놓은 뜻밖의 변화 [Oh!쎈 이슈]",
-   "source": "조선일보",
-   "time": "2026-12-23T06:00:00.000Z",
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/23/MIZWGOJZGQ3WGMDFGA4TEYJQGQ/",
-   "image": "https://www.chosun.com/resizer/v2/MZSDSZLFMRRGKMBUMU4TGODDHA.png?auth=239d433599b7e3aa8c1c8251b776f7cd30f21a8bb7be7f70f59d25331a2e4571&width=650&height=341&smart=true"
-  },
-  {
-   "id": "nw-kwWWt3eFNFcHpRV2M_b2M9NQ",
-   "type": "news",
-   "mood": "heal",
-   "animal": true,
-   "title": "대구 달성군자원봉사센터, 취약계층·유기견 보호소에 연탄 4550장 지원",
-   "source": "매일일보",
-   "time": "2026-12-23T04:45:10.000Z",
-   "link": "https://www.m-i.kr/news/articleView.html?idxno=2034636",
-   "image": "https://cdn.m-i.kr/news/photo/202612/2034636_2036007_3430.jpeg"
   },
   {
    "id": "yt-BZnpl2geOVc",
@@ -581,74 +490,6 @@
    "species": null
   },
   {
-   "id": "nw-3Wlc5c01uQkhlVEJyP29jPTU",
-   "type": "news",
-   "mood": "hope",
-   "animal": false,
-   "title": "학을 되돌려 놓기 위한 여정을 끈기 있게 이어가고 있습니다.",
-   "source": "Vietnam.vn",
-   "time": "2026-12-23T03:47:40.000Z",
-   "link": "https://www.vietnam.vn/ko/kien-tri-voi-hanh-trinh-dua-dan-seu-tro-ve",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/23/1797994708869_kien-tri-voi-hanh-trinh-dua-dan-seu-tro-ve20261223095116.webp"
-  },
-  {
-   "id": "yt-1ZN8xDjf7nQ",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "진도믹스 성장과정 현실판.. 이게 찐이지.. #강아지",
-   "source": "유튜브 · 겁쟁이 탁구",
-   "time": "2026-12-23T03:29:03.000Z",
-   "link": "https://www.youtube.com/watch?v=1ZN8xDjf7nQ",
-   "videoId": "1ZN8xDjf7nQ",
-   "cute": 0.71,
-   "species": null
-  },
-  {
-   "id": "nw-WSmtjVFZxVkRsalRRP29jPTU",
-   "type": "news",
-   "mood": "heal",
-   "animal": true,
-   "title": "유기견 입양 가정에 ‘크리스마스 선물’…노루페인트, 생활환경 개선제품 지원",
-   "source": "이투뉴스",
-   "time": "2026-12-23T02:49:15.000Z",
-   "link": "http://www.e2news.com/news/articleView.html?idxno=337416",
-   "image": "https://cdn.e2news.com/news/thumbnail/202612/337416_235848_4911_v150.jpg"
-  },
-  {
-   "id": "nw-EZGxiblJLZFZONFFRP29jPTU",
-   "type": "news",
-   "mood": "heal",
-   "animal": true,
-   "title": "조회수 6700만뷰 찍은 '고양이'…입양 시키려 영상 올렸다가 '시장님 개인 비서' 됐다",
-   "source": "전자신문",
-   "time": "2026-12-23T01:30:00.000Z",
-   "link": "https://www.etnews.com/20261222000314",
-   "image": "https://img.etnews.com/news/article/2026/12/22/news-p.v1.20261222.62f80a1706d94597a9b1814fbf452116_P1.jpg"
-  },
-  {
-   "id": "nw-wwU1ZWWFowOUxVMGs_b2M9NQ",
-   "type": "news",
-   "mood": "hope",
-   "animal": false,
-   "title": "[팩트체크] 두루미에게 먹이를 주는 것은 자연을 거스르는 일인가?",
-   "source": "에너지경제신문",
-   "time": "2026-12-22T22:02:36.000Z",
-   "link": "https://m.ekn.kr/view.php?key=20261223026507059",
-   "image": "https://www.ekn.kr/mnt/file_m/202612/news-p.v1.20261223.8cf2e88beac04f839d5a9da6ef15c75c_P1.jpg"
-  },
-  {
-   "id": "nw-saWFVMXNSelZDV1VFP29jPTU",
-   "type": "news",
-   "mood": "laugh",
-   "animal": true,
-   "title": "대만이 주목한 '성심당'...어머니가 만든 '시루 케이크' [앵커리포트]",
-   "source": "YTN",
-   "time": "2026-12-22T21:39:00.000Z",
-   "link": "https://www.ytn.co.kr/_ln/0115_202612230639214568",
-   "image": "https://image.ytn.co.kr/general/jpg/2026/1223/202612230639214568_t.jpg"
-  },
-  {
    "id": "yt-QcrkStUqtWA",
    "type": "video",
    "mood": "heal",
@@ -658,7 +499,7 @@
    "time": "2026-12-22T16:27:52.000Z",
    "link": "https://www.youtube.com/watch?v=QcrkStUqtWA",
    "videoId": "QcrkStUqtWA",
-   "cute": 0.42,
+   "cute": 0.4,
    "species": null
   },
   {
@@ -671,7 +512,7 @@
    "time": "2026-12-22T15:40:18.000Z",
    "link": "https://www.youtube.com/watch?v=dKjdsOzvWW8",
    "videoId": "dKjdsOzvWW8",
-   "cute": 0.28,
+   "cute": 0.26,
    "species": null
   },
   {
@@ -684,7 +525,7 @@
    "time": "2026-12-22T12:32:23.000Z",
    "link": "https://www.youtube.com/watch?v=vqFsvteXLnk",
    "videoId": "vqFsvteXLnk",
-   "cute": 0.52,
+   "cute": 0.56,
    "species": null
   },
   {
@@ -724,19 +565,6 @@
    "link": "https://www.youtube.com/watch?v=zXqln387NbQ",
    "videoId": "zXqln387NbQ",
    "cute": 0.92,
-   "species": null
-  },
-  {
-   "id": "yt-Hq2I5C2ctwY",
-   "type": "video",
-   "mood": "laugh",
-   "animal": true,
-   "title": "Baby sister falls asleep on big brother *so cute* #shorts",
-   "source": "유튜브 · The Trench Family",
-   "time": "2026-12-21T20:04:57.000Z",
-   "link": "https://www.youtube.com/watch?v=Hq2I5C2ctwY",
-   "videoId": "Hq2I5C2ctwY",
-   "cute": 0.8,
    "species": null
   },
   {
@@ -805,32 +633,6 @@
    "species": null
   },
   {
-   "id": "yt-Qaj1ToKw4pw",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "8주 골든과 9개월 아기, 지금은",
-   "source": "유튜브 · 반려의 정석",
-   "time": "2026-12-20T08:24:33.000Z",
-   "link": "https://www.youtube.com/watch?v=Qaj1ToKw4pw",
-   "videoId": "Qaj1ToKw4pw",
-   "cute": 0.67,
-   "species": null
-  },
-  {
-   "id": "yt-3rpuo14MbP8",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "Funniest Baby Animals! 😂",
-   "source": "유튜브 · ICON VISHNU",
-   "time": "2026-12-20T06:30:30.000Z",
-   "link": "https://www.youtube.com/watch?v=3rpuo14MbP8",
-   "videoId": "3rpuo14MbP8",
-   "cute": 0.18,
-   "species": null
-  },
-  {
    "id": "yt-DR5tPkicY-c",
    "type": "video",
    "mood": "heal",
@@ -842,6 +644,32 @@
    "videoId": "DR5tPkicY-c",
    "cute": 0.5,
    "species": "penguin"
+  },
+  {
+   "id": "yt-b7mRo3Q1zxI",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "🤣 cute talk🤣😺! #trending #funny #viral #cat #explore #shorts #cats #100millon #1000subscriber",
+   "source": "유튜브 · A R FUN unlimited",
+   "time": "2026-12-18T15:19:02.000Z",
+   "link": "https://www.youtube.com/watch?v=b7mRo3Q1zxI",
+   "videoId": "b7mRo3Q1zxI",
+   "cute": 0.7,
+   "species": null
+  },
+  {
+   "id": "yt-yEgaaK1nmiw",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "😹Poopy's Stinky Fart💨 #Shorts #viral #subscribers #catsofyoutube #kittens",
+   "source": "유튜브 · Madiha Irfan",
+   "time": "2026-12-16T13:15:26.000Z",
+   "link": "https://www.youtube.com/watch?v=yEgaaK1nmiw",
+   "videoId": "yEgaaK1nmiw",
+   "cute": 0.48,
+   "species": null
   },
   {
    "id": "yt-JF-N1cOCw8c",
@@ -857,6 +685,19 @@
    "species": null
   },
   {
+   "id": "yt-_91pDyeVYLg",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "Soft kitten meowing  #cat #kitten #cute",
+   "source": "유튜브 · Usa Cat",
+   "time": "2026-12-14T13:08:02.000Z",
+   "link": "https://www.youtube.com/watch?v=_91pDyeVYLg",
+   "videoId": "_91pDyeVYLg",
+   "cute": 0.29,
+   "species": null
+  },
+  {
    "id": "yt-7nhpuIMJD7c",
    "type": "video",
    "mood": "heal",
@@ -867,19 +708,6 @@
    "link": "https://www.youtube.com/watch?v=7nhpuIMJD7c",
    "videoId": "7nhpuIMJD7c",
    "cute": 0.92,
-   "species": null
-  },
-  {
-   "id": "yt-GgavtK0t38Q",
-   "type": "video",
-   "mood": "laugh",
-   "animal": true,
-   "title": "Ye bag nahi jaadu ka pitara hai #minivlog #shorts #dailyvlog #bag #baby",
-   "source": "유튜브 · Life with Priya Rao",
-   "time": "2026-12-14T06:12:58.000Z",
-   "link": "https://www.youtube.com/watch?v=GgavtK0t38Q",
-   "videoId": "GgavtK0t38Q",
-   "cute": 0.18,
    "species": null
   },
   {
@@ -931,7 +759,7 @@
    "time": "2026-12-12T15:30:13.000Z",
    "link": "https://www.youtube.com/watch?v=TzcvvkW1K4A",
    "videoId": "TzcvvkW1K4A",
-   "cute": 0.3,
+   "cute": 0.32,
    "species": null
   },
   {
@@ -944,7 +772,7 @@
    "time": "2026-12-11T09:41:15.000Z",
    "link": "https://www.youtube.com/watch?v=cYcn5O-ceZg",
    "videoId": "cYcn5O-ceZg",
-   "cute": 0.36,
+   "cute": 0.34,
    "species": null
   },
   {
@@ -957,7 +785,7 @@
    "time": "2026-12-11T07:13:28.000Z",
    "link": "https://www.youtube.com/watch?v=OF64nuZky6Y",
    "videoId": "OF64nuZky6Y",
-   "cute": 0.58,
+   "cute": 0.54,
    "species": null
   },
   {
@@ -1009,7 +837,7 @@
    "time": "2026-12-08T11:43:27.000Z",
    "link": "https://www.youtube.com/watch?v=SRo5Lv2szuI",
    "videoId": "SRo5Lv2szuI",
-   "cute": 0.48,
+   "cute": 0.44,
    "species": null
   },
   {
@@ -1048,7 +876,7 @@
    "time": "2026-12-04T22:00:30.000Z",
    "link": "https://www.youtube.com/watch?v=MI4oOclvH_o",
    "videoId": "MI4oOclvH_o",
-   "cute": 0.76,
+   "cute": 0.74,
    "species": null
   },
   {
@@ -1113,7 +941,7 @@
    "time": "2026-11-30T23:22:24.000Z",
    "link": "https://www.youtube.com/watch?v=N84MCT3LykI",
    "videoId": "N84MCT3LykI",
-   "cute": 0.64,
+   "cute": 0.66,
    "species": "elephant"
   },
   {
@@ -1126,7 +954,7 @@
    "time": "2026-11-30T14:05:35.000Z",
    "link": "https://www.youtube.com/watch?v=I5fdjuVfz-A",
    "videoId": "I5fdjuVfz-A",
-   "cute": 0.66,
+   "cute": 0.6,
    "species": "panda"
   }
  ]
