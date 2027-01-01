@@ -1,16 +1,26 @@
 {
- "updated": "2026-12-31T23:33:37.790Z",
+ "updated": "2027-01-01T06:48:29.279Z",
  "items": [
   {
-   "id": "nw-aNmFFNU1ObFV6ZEdjP29jPTU",
+   "id": "nw-a3h6Y0c1RVkyeFhVQT9vYz01",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "서귀포시, 공중위생업소와 함께 따뜻한 이웃사랑",
+   "source": "뉴스N제주",
+   "time": "2027-01-01T01:55:21.000Z",
+   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=308194"
+  },
+  {
+   "id": "nw-ZmUjBabU1VOVJNMVU_b2M9NQ",
    "type": "news",
    "mood": "hope",
    "animal": false,
    "title": "온순하고 평화로운 양(羊)…1만1000년 인류와 함께 진화해온 가족",
-   "source": "기후에너지데이터뱅크",
-   "time": "2026-12-31T22:10:02.000Z",
-   "link": "https://edata.ekn.kr/article/view/ekn202701010001",
-   "image": "https://edata.ekn.kr/data/ekn/image/2027/01/01/ekn20270101000001.jpg"
+   "source": "에너지경제신문",
+   "time": "2026-12-31T21:30:00.000Z",
+   "link": "https://m.ekn.kr/view.php?key=20261231028028620",
+   "image": "https://www.ekn.kr/mnt/file_m/202612/news-p.v1.20261230.de7a668f511846d3ac66e19b3ca81c57_P1.jpg"
   },
   {
    "id": "nw-5eVUyd3dRVTF6VEdjP29jPTU",
@@ -24,16 +34,6 @@
    "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/31/1798709106252_trao-luu-tao-anh-thu-cung-bang-ai-gay-sot-coi-chung-lo-du-lieu-ca-nhan-2511.png"
   },
   {
-   "id": "nw-dk9EZFRSa3BhUjE5Rj9vYz01",
-   "type": "news",
-   "mood": "heal",
-   "animal": true,
-   "title": "태안동물보호협회. 동물복지 증진 분야 유공...태안군수 표창 수상",
-   "source": "팍스경제TV",
-   "time": "2026-12-31T09:02:17.000Z",
-   "link": "https://www.paxetv.com/news/articleView.html?idxno=290705"
-  },
-  {
    "id": "nw-Gall6ZENOVWhFWVRrP29jPTU",
    "type": "news",
    "mood": "hope",
@@ -43,6 +43,16 @@
    "time": "2026-12-31T08:43:47.000Z",
    "link": "https://www.vietnam.vn/ko/nhung-diem-sang-cua-the-gioi-nam-2026",
    "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/31/1798704343403_anh-1-nasa-png.webp"
+  },
+  {
+   "id": "nw-TU0yTlRTVE40VWpJdz9vYz01",
+   "type": "news",
+   "mood": "laugh",
+   "animal": true,
+   "title": "아기 고양이 뉴진스 해린의 취향 가득 애장템! 🐈 #네이름택 #뉴진스 #해린 | ELLE KOREA",
+   "source": "Howl.Link",
+   "time": "2026-12-31T08:00:37.000Z",
+   "link": "https://t.co/a8ZTzw721z"
   },
   {
    "id": "nw-9la0k0WjNSQlZXaEI_b2M9NQ",
@@ -87,17 +97,6 @@
    "time": "2026-12-31T05:53:00.000Z",
    "link": "https://www.kbmaeil.com/article/20261231500184",
    "image": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/12/31/.cache/512/20261231500182.jpg"
-  },
-  {
-   "id": "nw-6VjB0bk4wRjZjbVJSP29jPTU",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "서귀포시, 공중위생업소와 함께 따뜻한 이웃사랑",
-   "source": "지금제주",
-   "time": "2026-12-31T05:10:36.000Z",
-   "link": "https://www.jigeumjeju.com/news/articleView.html?idxno=120339",
-   "image": "https://cdn.jigeumjeju.com/news/thumbnail/202612/120339_106106_1022_v150.jpg"
   },
   {
    "id": "nw-01bGNGcFNRMDVYUVE_b2M9NQ",
@@ -175,17 +174,6 @@
    "link": "https://news.knn.co.kr/news/article/196506"
   },
   {
-   "id": "nw-NVVWhKYW5sclIySlo_b2M9NQ",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "성동구, 이웃과 함께하는 ‘따뜻한 겨울나기’ 나눔 이어져",
-   "source": "시정일보",
-   "time": "2026-12-30T09:19:28.000Z",
-   "link": "https://www.sijung.co.kr/news/articleView.html?idxno=444936",
-   "image": "https://cdn.sijung.co.kr/news/thumbnail/202612/444936_258056_1817_v150.jpg"
-  },
-  {
    "id": "nw-d01FVTVabGhTVUdWMD9vYz01",
    "type": "news",
    "mood": "touch",
@@ -199,7 +187,7 @@
   {
    "id": "nw-dSNWVIVTFjbXBUU1E_b2M9NQ",
    "type": "news",
-   "mood": "laugh",
+   "mood": "heal",
    "animal": true,
    "title": "[청춘어람] ‘얼마예요?’라는 질문",
    "source": "기호일보",
@@ -217,17 +205,6 @@
    "time": "2026-12-30T06:07:13.000Z",
    "link": "https://www.kwnews.co.kr/article/20261230501051",
    "image": "https://kbhvfnyo14945.edge.naverncp.com/data2/content/image/2026/12/30/.cache/512/20261230501046.jpg"
-  },
-  {
-   "id": "nw-OTVhMGczWTNnd1RrRT9vYz01",
-   "type": "news",
-   "mood": "touch",
-   "animal": false,
-   "title": "천안 도담i어린이집, 작은 손길 모아 따뜻한 이웃사랑",
-   "source": "충청매일",
-   "time": "2026-12-30T05:30:07.000Z",
-   "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120690",
-   "image": "https://cdn.ccdn.co.kr/news/thumbnail/202612/1120690_634616_3007_v150.jpg"
   },
   {
    "id": "nw-GU2NDMTNjbE5QUWtFP29jPTU",
@@ -318,6 +295,16 @@
    "image": "https://imggo.seoul.co.kr/img/go_share.png"
   },
   {
+   "id": "nw-R1ZvWkhOMVIxTkZaQT9vYz01",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "다시면에 연말연시 따뜻한 이웃사랑 이어져",
+   "source": "나주투데이",
+   "time": "2026-12-29T12:55:26.000Z",
+   "link": "http://www.najutoday.co.kr/news/articleView.html?idxno=38175"
+  },
+  {
    "id": "yt-U3xqn3WwVp8",
    "type": "video",
    "mood": "heal",
@@ -375,6 +362,16 @@
    "image": "https://cdn.dongbuknews.com/news/thumbnail/202612/8066_9379_0929_v150.jpg"
   },
   {
+   "id": "nw-tY2pWNFpFaHBOMkZuP29jPTU",
+   "type": "news",
+   "mood": "touch",
+   "animal": false,
+   "title": "파주시 법원읍 이장협의회, 성탄절 맞아 이웃을 위한 따뜻한 나눔",
+   "source": "경기평화신문",
+   "time": "2026-12-28T23:02:00.000Z",
+   "link": "https://www.ggpyeonghwa.com/644399"
+  },
+  {
    "id": "nw-JPRE4wT0RSU1p6VkY_b2M9NQ",
    "type": "news",
    "mood": "heal",
@@ -395,7 +392,7 @@
    "time": "2026-12-28T19:15:36.000Z",
    "link": "https://www.youtube.com/watch?v=Adxj26WxX0A",
    "videoId": "Adxj26WxX0A",
-   "cute": 0.4,
+   "cute": 0.42,
    "species": "elephant"
   },
   {
@@ -408,7 +405,7 @@
    "time": "2026-12-28T18:00:02.000Z",
    "link": "https://www.youtube.com/watch?v=aGHC_TZOU9Q",
    "videoId": "aGHC_TZOU9Q",
-   "cute": 0.54,
+   "cute": 0.56,
    "species": null
   },
   {
@@ -476,7 +473,7 @@
    "time": "2026-12-28T05:00:32.000Z",
    "link": "https://www.youtube.com/watch?v=Sz5zzbSTD3U",
    "videoId": "Sz5zzbSTD3U",
-   "cute": 0.6,
+   "cute": 0.67,
    "species": "panda"
   },
   {
@@ -521,7 +518,7 @@
    "time": "2026-12-27T13:00:36.000Z",
    "link": "https://www.youtube.com/watch?v=BXeHw2_-Pkw",
    "videoId": "BXeHw2_-Pkw",
-   "cute": 0.7,
+   "cute": 0.68,
    "species": "penguin"
   },
   {
@@ -538,15 +535,15 @@
    "species": null
   },
   {
-   "id": "nw-saE5UVWRrVUZOWVNRP29jPTU",
+   "id": "nw-NUhiR1pMV25Bd1kwRT9vYz01",
    "type": "news",
    "mood": "laugh",
    "animal": true,
-   "title": "앤더블, 다섯 고양이로 변신…화제의 ‘보핍보핍’ 안무 영상 공개",
-   "source": "매일경제",
-   "time": "2026-12-27T08:47:39.000Z",
-   "link": "https://www.mk.co.kr/news/entertain/12243760",
-   "image": "https://pimg.mk.co.kr/news/cms/202612/27/news-p.v1.20261227.23bf1003778c4b0288d974bf547c964b_R.png"
+   "title": "일본 시장의 '샴 고양이 비서'",
+   "source": "Vietnam.vn",
+   "time": "2026-12-27T10:07:39.000Z",
+   "link": "https://www.vietnam.vn/ko/thu-ky-meo-xiem-cua-thi-truong-nhat-ban",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/27/1798363723053_news-pv12026122262f80a1706d94597a9b1814fb-jpg.webp"
   },
   {
    "id": "yt-ayB99gbyaok",
@@ -558,7 +555,7 @@
    "time": "2026-12-27T06:51:51.000Z",
    "link": "https://www.youtube.com/watch?v=ayB99gbyaok",
    "videoId": "ayB99gbyaok",
-   "cute": 0.33,
+   "cute": 0.4,
    "species": null
   },
   {
@@ -573,6 +570,17 @@
    "videoId": "4kJMLya_Y-o",
    "cute": 0.33,
    "species": null
+  },
+  {
+   "id": "nw-UxV0VOR1dtMUtWRTA_b2M9NQ",
+   "type": "news",
+   "mood": "hope",
+   "animal": false,
+   "title": "수산과학원, 천연기념물 어름치 5000마리 방류… 서식 개체수 증대 추진",
+   "source": "스카이데일리",
+   "time": "2026-12-27T03:23:13.000Z",
+   "link": "https://www.skyedaily.com/news/news_view.html?ID=202989&SKYEDAILY_MOBILE=1",
+   "image": "https://pds.skyedaily.com/top_image/202308/202989_p.jpg"
   },
   {
    "id": "yt--JdR8vuYdzY",
@@ -610,7 +618,7 @@
    "time": "2026-12-26T15:46:20.000Z",
    "link": "https://www.youtube.com/watch?v=78FFYfjfqFs",
    "videoId": "78FFYfjfqFs",
-   "cute": 0.26,
+   "cute": 0.24,
    "species": null
   },
   {
@@ -647,7 +655,8 @@
    "title": "장나라, 유기견 보호소에 2000만원 기부…성탄절에도 이어진 선행",
    "source": "JTBC",
    "time": "2026-12-26T10:59:20.000Z",
-   "link": "https://news.jtbc.co.kr/article/NB12334912"
+   "link": "https://news.jtbc.co.kr/article/NB12334912",
+   "image": "https://photo.jtbc.co.kr/news/jam_photo/202612/26/94779c85-2bb8-456c-841f-338e3967c11a.jpg"
   },
   {
    "id": "yt-wrHsvDf6-eM",
@@ -659,7 +668,7 @@
    "time": "2026-12-26T10:07:18.000Z",
    "link": "https://www.youtube.com/watch?v=wrHsvDf6-eM",
    "videoId": "wrHsvDf6-eM",
-   "cute": 0.18,
+   "cute": 0.17,
    "species": null
   },
   {
@@ -672,7 +681,7 @@
    "time": "2026-12-25T22:00:28.000Z",
    "link": "https://www.youtube.com/watch?v=kOjs__9nqIo",
    "videoId": "kOjs__9nqIo",
-   "cute": 0.34,
+   "cute": 0.38,
    "species": null
   },
   {
@@ -685,7 +694,7 @@
    "time": "2026-12-25T17:24:10.000Z",
    "link": "https://www.youtube.com/watch?v=ochJJAl2gVU",
    "videoId": "ochJJAl2gVU",
-   "cute": 0.5,
+   "cute": 0.46,
    "species": null
   },
   {
@@ -698,7 +707,7 @@
    "time": "2026-12-25T15:00:13.000Z",
    "link": "https://www.youtube.com/watch?v=dmox_VWc6ys",
    "videoId": "dmox_VWc6ys",
-   "cute": 0.52,
+   "cute": 0.54,
    "species": null
   },
   {
@@ -711,19 +720,21 @@
    "time": "2026-12-25T13:00:38.000Z",
    "link": "https://www.youtube.com/watch?v=K4eNECumflI",
    "videoId": "K4eNECumflI",
-   "cute": 0.66,
+   "cute": 0.64,
    "species": "elephant"
   },
   {
-   "id": "nw-TjBjMHhZZEVJeVQzYz9vYz01",
-   "type": "news",
-   "mood": "laugh",
+   "id": "yt-4wC5lhEV4Rc",
+   "type": "video",
+   "mood": "heal",
    "animal": true,
-   "title": "신시아 2세가 만든 빵 고양이 탐정! '실버 팰리스', 공식 굿즈 스토어 특별 점원 '복슬발·달콤수염' 공개",
-   "source": "www.duckhub.co.kr",
-   "time": "2026-12-25T05:52:01.000Z",
-   "link": "https://www.duckhub.co.kr/news/articleView.html?idxno=3163",
-   "image": "https://cdn.duckhub.co.kr/news/photo/202612/3163_14445_5051.jpg"
+   "title": "She and Kitten Go on a Treasure Hunt! 🐱💰✨ #shorts #funny #comedy",
+   "source": "유튜브 · Rasty Cerben",
+   "time": "2026-12-25T11:10:00.000Z",
+   "link": "https://www.youtube.com/watch?v=4wC5lhEV4Rc",
+   "videoId": "4wC5lhEV4Rc",
+   "cute": 0.23,
+   "species": null
   },
   {
    "id": "yt-GB-wagDAWxY",
@@ -736,19 +747,6 @@
    "link": "https://www.youtube.com/watch?v=GB-wagDAWxY",
    "videoId": "GB-wagDAWxY",
    "cute": 0.33,
-   "species": null
-  },
-  {
-   "id": "yt-_pC_PTRFX50",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "Nobody Wanted This Poor Kitten on Christmas 🥺🎄#sorts",
-   "source": "유튜브 · catty film",
-   "time": "2026-12-24T12:51:46.000Z",
-   "link": "https://www.youtube.com/watch?v=_pC_PTRFX50",
-   "videoId": "_pC_PTRFX50",
-   "cute": 0.7,
    "species": null
   },
   {
@@ -774,7 +772,7 @@
    "time": "2026-12-24T06:32:39.000Z",
    "link": "https://www.youtube.com/watch?v=uxeDlcVuHs4",
    "videoId": "uxeDlcVuHs4",
-   "cute": 0.26,
+   "cute": 0.28,
    "species": null
   },
   {
@@ -791,19 +789,6 @@
    "species": null
   },
   {
-   "id": "yt-VKL1Ns9QEyc",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "Baby Animals vs. Full Grown GIANTS  🤯 #wildlife  #transformation   #animals  #cute",
-   "source": "유튜브 · Animals King",
-   "time": "2026-12-23T15:30:05.000Z",
-   "link": "https://www.youtube.com/watch?v=VKL1Ns9QEyc",
-   "videoId": "VKL1Ns9QEyc",
-   "cute": 0.57,
-   "species": null
-  },
-  {
    "id": "yt-akombiMlRgo",
    "type": "video",
    "mood": "heal",
@@ -813,7 +798,7 @@
    "time": "2026-12-23T10:09:17.000Z",
    "link": "https://www.youtube.com/watch?v=akombiMlRgo",
    "videoId": "akombiMlRgo",
-   "cute": 0.8,
+   "cute": 0.72,
    "species": null
   },
   {
@@ -841,6 +826,19 @@
    "videoId": "XTCDgxPbVNE",
    "cute": 0.5,
    "species": null
+  },
+  {
+   "id": "yt-LSvuw9ziSTM",
+   "type": "video",
+   "mood": "heal",
+   "animal": true,
+   "title": "죽순 위로와 재채기 놀람부터 질투까지 매력 넘치는 아기 판다",
+   "source": "유튜브 · 뽀짝시그널",
+   "time": "2026-12-18T23:55:39.000Z",
+   "link": "https://www.youtube.com/watch?v=LSvuw9ziSTM",
+   "videoId": "LSvuw9ziSTM",
+   "cute": 0.75,
+   "species": "panda"
   },
   {
    "id": "yt-7VTKs4jvc_o",
@@ -878,7 +876,7 @@
    "time": "2026-12-14T06:30:00.000Z",
    "link": "https://www.youtube.com/watch?v=7nhpuIMJD7c",
    "videoId": "7nhpuIMJD7c",
-   "cute": 0.92,
+   "cute": 0.96,
    "species": null
   },
   {
@@ -895,19 +893,6 @@
    "species": null
   },
   {
-   "id": "yt-TzcvvkW1K4A",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "Wait Until You See What These Baby Animals Do! 🤯",
-   "source": "유튜브 · JuzKun",
-   "time": "2026-12-12T15:30:13.000Z",
-   "link": "https://www.youtube.com/watch?v=TzcvvkW1K4A",
-   "videoId": "TzcvvkW1K4A",
-   "cute": 0.32,
-   "species": null
-  },
-  {
    "id": "yt-cYcn5O-ceZg",
    "type": "video",
    "mood": "heal",
@@ -917,7 +902,7 @@
    "time": "2026-12-11T09:41:15.000Z",
    "link": "https://www.youtube.com/watch?v=cYcn5O-ceZg",
    "videoId": "cYcn5O-ceZg",
-   "cute": 0.34,
+   "cute": 0.28,
    "species": null
   },
   {
@@ -930,7 +915,7 @@
    "time": "2026-12-11T07:13:28.000Z",
    "link": "https://www.youtube.com/watch?v=OF64nuZky6Y",
    "videoId": "OF64nuZky6Y",
-   "cute": 0.54,
+   "cute": 0.56,
    "species": null
   },
   {
@@ -943,7 +928,7 @@
    "time": "2026-12-11T03:45:30.000Z",
    "link": "https://www.youtube.com/watch?v=78TLnVxaaEA",
    "videoId": "78TLnVxaaEA",
-   "cute": 0.68,
+   "cute": 0.64,
    "species": "panda"
   },
   {
@@ -995,7 +980,7 @@
    "time": "2026-12-08T11:43:27.000Z",
    "link": "https://www.youtube.com/watch?v=SRo5Lv2szuI",
    "videoId": "SRo5Lv2szuI",
-   "cute": 0.38,
+   "cute": 0.42,
    "species": null
   },
   {
@@ -1021,7 +1006,7 @@
    "time": "2026-12-07T03:30:38.000Z",
    "link": "https://www.youtube.com/watch?v=cKwrEnSlKjs",
    "videoId": "cKwrEnSlKjs",
-   "cute": 0.52,
+   "cute": 0.46,
    "species": null
   },
   {
@@ -1060,7 +1045,7 @@
    "time": "2026-12-04T22:00:30.000Z",
    "link": "https://www.youtube.com/watch?v=MI4oOclvH_o",
    "videoId": "MI4oOclvH_o",
-   "cute": 0.72,
+   "cute": 0.76,
    "species": null
   },
   {
@@ -1075,19 +1060,6 @@
    "videoId": "oytQNmkmP6U",
    "cute": 0.6,
    "species": null
-  },
-  {
-   "id": "yt-0QrwnTkNops",
-   "type": "video",
-   "mood": "heal",
-   "animal": true,
-   "title": "SIGMA Squid vs Baby Panda vs Bacon in obby! 😲",
-   "source": "유튜브 · Bacon Sosaa",
-   "time": "2026-12-03T16:00:11.000Z",
-   "link": "https://www.youtube.com/watch?v=0QrwnTkNops",
-   "videoId": "0QrwnTkNops",
-   "cute": 0.58,
-   "species": "panda"
   },
   {
    "id": "yt-8rOD_XM_RbQ",
